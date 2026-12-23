@@ -1,0 +1,121 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: SailMat
+  m_Shader: {fileID: -6465566751694194690, guid: a8f6ab1550e52d94585cccd98868e0a3, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 2
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses:
+  - MOTIONVECTORS
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _Sail_Mask:
+        m_Texture: {fileID: 2800000, guid: d075d18496123d246997954acf5e100c, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SampleTexture2D_563f1dd7c19e40c29cc4afb2a6f01259_Texture_1_Texture2D:
+        m_Texture: {fileID: 2800000, guid: 116029b6da483b945bde15df76b76684, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SampleTexture2D_89863656887a42ffbf52ef59d47536d1_Texture_1_Texture2D:
+        m_Texture: {fileID: 2800000, guid: 87dd5a03f0e850f4c876065cfca9eda1, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SampleTexture2D_f9b9b6253beb48cbb0f11d3e404fd7e2_Texture_1_Texture2D:
+        m_Texture: {fileID: 2800000, guid: 116029b6da483b945bde15df76b76684, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_Lightmaps:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_LightmapsInd:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_ShadowMasks:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _A: 1
+    - _Active: 0
+    - _Active_1: 0
+    - _B: 0
+    - _Bottom_Left_Anchor_Weight: 1
+    - _C: 0
+    - _Corner_Strength: 1
+    - _Density: 2
+    - _Edge_1: 1
+    - _Edge_Smoothness: 1.11
+    - _Fold_Amp: 0.015
+    - _Fold_Amp_End: 0.03
+    - _Fold_Amp_Start: 0
+    - _Fold_Freq: 2
+    - _Fold_Freq_End: 3
+    - _Fold_Freq_Start: 0
+    - _Height: 2
+    - _Height_End: 2
+    - _Height_Start: 1
+    - _Power: 1
+    - _Power_1: 1
+    - _QueueControl: 0
+    - _QueueOffset: 0
+    - _Roll_Amount: 0
+    - _Roll_Thickness: 0.08
+    - _Roll_Thickness_End: 0.1
+    - _Roll_Thickness_Start: 0.01
+    - _Slider_1: 1
+    - _Slider_2: 1
+    - _Speed: 2
+    - _Swag_Count: 3
+    - _Swag_Count_End: 0
+    - _Swag_Count_Start: 0
+    - _Swag_Depth: 0.5
+    - _Swag_Depth_End: 0
+    - _Swag_Depth_Start: 0
+    - _Top_RIght_Anchor_Weight: 1
+    - _Top_Right_Anchor: 0
+    - _Top_Right_Anchor_Weight: 0.476
+    - _Z_Offset: 0.12
+    m_Colors:
+    - _Flapping_Amount: {r: 0, g: 0.1, b: 0, a: 0}
+    - _Offset: {r: 1, g: 1, b: 0, a: 0}
+    - _Offset_End: {r: 0, g: 0, b: 0, a: 0}
+    - _Offset_End_1: {r: 0, g: 0, b: 0, a: 0}
+    - _Offset_Start: {r: 0, g: 0, b: 0, a: 0}
+    - _Offset_Start_1: {r: 0, g: 0, b: 0, a: 0}
+    - _Test: {r: 0.45, g: -0.2, b: -0.25, a: 0}
+    - _Tiling: {r: 0.25, g: 0.25, b: 0, a: 0}
+    - _Top_Right_Anchor: {r: -2, g: 0, b: 0, a: 0}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
+--- !u!114 &3121232078294791679
+MonoBehaviour:
+  m_ObjectHideFlags: 11
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0353a89b1f911e48b9e16bdc9f2e058, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Editor::UnityEditor.Rendering.Universal.AssetVersion
+  version: 10

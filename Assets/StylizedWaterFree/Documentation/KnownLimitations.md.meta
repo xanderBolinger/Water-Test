@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 1201bbac698727d498f49f0f938c4cf9
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 433534
+  packageName: "Stylized Tropical Water \u2013 Free (URP)"
+  packageVersion: 1.0.0
+  assetPath: Assets/StylizedWaterFree/Documentation/KnownLimitations.md
+  uploadId: 1058066

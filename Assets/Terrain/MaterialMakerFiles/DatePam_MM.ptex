@@ -1,0 +1,368 @@
+{
+	"connections": [
+		{
+			"from": "anisotropic_kuwahara",
+			"from_port": 0,
+			"to": "adjust_hsv",
+			"to_port": 0
+		},
+		{
+			"from": "anisotropic_kuwahara",
+			"from_port": 0,
+			"to": "colorize",
+			"to_port": 0
+		},
+		{
+			"from": "colorize_2",
+			"from_port": 0,
+			"to": "rotate",
+			"to_port": 0
+		},
+		{
+			"from": "rotate",
+			"from_port": 0,
+			"to": "blend2",
+			"to_port": 1
+		},
+		{
+			"from": "decompose_2",
+			"from_port": 0,
+			"to": "combine",
+			"to_port": 0
+		},
+		{
+			"from": "decompose_2",
+			"from_port": 1,
+			"to": "combine",
+			"to_port": 1
+		},
+		{
+			"from": "decompose_2",
+			"from_port": 2,
+			"to": "combine",
+			"to_port": 2
+		},
+		{
+			"from": "anisotropic_kuwahara",
+			"from_port": 0,
+			"to": "blend2",
+			"to_port": 0
+		},
+		{
+			"from": "combine",
+			"from_port": 0,
+			"to": "export",
+			"to_port": 0
+		},
+		{
+			"from": "anisotropic_kuwahara_2",
+			"from_port": 0,
+			"to": "combine",
+			"to_port": 3
+		},
+		{
+			"from": "image",
+			"from_port": 0,
+			"to": "anisotropic_kuwahara",
+			"to_port": 0
+		},
+		{
+			"from": "image",
+			"from_port": 0,
+			"to": "decompose",
+			"to_port": 0
+		},
+		{
+			"from": "decompose",
+			"from_port": 3,
+			"to": "anisotropic_kuwahara_2",
+			"to_port": 0
+		},
+		{
+			"from": "anisotropic_kuwahara",
+			"from_port": 0,
+			"to": "decompose_2",
+			"to_port": 0
+		}
+	],
+	"label": "Graph",
+	"longdesc": "",
+	"name": "@Node@77802",
+	"node_position": {
+		"x": 0.0,
+		"y": 0.0
+	},
+	"nodes": [
+		{
+			"export_paths": {},
+			"name": "Material",
+			"node_position": {
+				"x": 0.0,
+				"y": 0.0
+			},
+			"parameters": {
+				"albedo_color": {
+					"a": 1.0,
+					"b": 1.0,
+					"g": 1.0,
+					"r": 1.0,
+					"type": "Color"
+				},
+				"ao": 1.0,
+				"depth_scale": 0.5,
+				"emission_energy": 1.0,
+				"flags_transparent": true,
+				"metallic": 0.0,
+				"normal": 1.0,
+				"roughness": 1.0,
+				"size": 11,
+				"sss": 1.0
+			},
+			"seed_int": 0,
+			"type": "material"
+		},
+		{
+			"name": "classic_kuwahara",
+			"node_position": {
+				"x": -1311.95642089844,
+				"y": -63.5841636657715
+			},
+			"parameters": {
+				"buffer": 1.0,
+				"resolution": 10.0,
+				"size": 2.0
+			},
+			"seed_int": 0,
+			"type": "classic_kuwahara"
+		},
+		{
+			"name": "generalized_kuwahara",
+			"node_position": {
+				"x": -1323.27673339844,
+				"y": 271.902984619141
+			},
+			"parameters": {
+				"buffer": 1.0,
+				"resolution": 10.0,
+				"size": 6.0
+			},
+			"seed_int": 0,
+			"type": "generalized_kuwahara"
+		},
+		{
+			"name": "colorize",
+			"node_position": {
+				"x": -838.428771972656,
+				"y": 263.822052001953
+			},
+			"parameters": {
+				"gradient": {
+					"interpolation": 2,
+					"points": [
+						{
+							"a": 1.0,
+							"b": 0.0,
+							"g": 0.0,
+							"pos": 0.0,
+							"r": 0.0
+						},
+						{
+							"a": 1.0,
+							"b": 0.0,
+							"g": 0.0,
+							"pos": 0.00000100008403981,
+							"r": 0.0
+						},
+						{
+							"a": 1.0,
+							"b": 0.0,
+							"g": 0.0,
+							"pos": 1.0,
+							"r": 0.0
+						}
+					],
+					"type": "Gradient"
+				}
+			},
+			"seed_int": 0,
+			"type": "colorize"
+		},
+		{
+			"name": "adjust_hsv",
+			"node_position": {
+				"x": -859.653686523438,
+				"y": 115.377838134766
+			},
+			"parameters": {
+				"hue": 0.0,
+				"saturation": 1.0,
+				"value": 1.675
+			},
+			"seed_int": 0,
+			"type": "adjust_hsv"
+		},
+		{
+			"name": "decompose",
+			"node_position": {
+				"x": -1569.23864746094,
+				"y": 328.698913574219
+			},
+			"parameters": {},
+			"seed_int": 0,
+			"type": "decompose"
+		},
+		{
+			"name": "colorize_2",
+			"node_position": {
+				"x": -1290.61889648438,
+				"y": 515.812072753906
+			},
+			"parameters": {
+				"gradient": {
+					"interpolation": 0,
+					"points": [
+						{
+							"a": 1.0,
+							"b": 1.0,
+							"g": 1.0,
+							"pos": 0,
+							"r": 1.0
+						},
+						{
+							"a": 1.0,
+							"b": 1.0,
+							"g": 1.0,
+							"pos": -0.00000899991596018085,
+							"r": 1.0
+						},
+						{
+							"a": 1.0,
+							"b": 0.0,
+							"g": 0.150740131735802,
+							"pos": 0.0000110000840398192,
+							"r": 0.18359375
+						}
+					],
+					"type": "Gradient"
+				}
+			},
+			"seed_int": 0,
+			"type": "colorize"
+		},
+		{
+			"name": "combine",
+			"node_position": {
+				"x": -381.470062255859,
+				"y": 455.310485839844
+			},
+			"parameters": {},
+			"seed_int": 0,
+			"type": "combine"
+		},
+		{
+			"generic_size": 1,
+			"name": "blend2",
+			"node_position": {
+				"x": -925.816345214844,
+				"y": 462.322021484375
+			},
+			"parameters": {
+				"amount1": 0.0,
+				"blend_type1": 12
+			},
+			"seed_int": 0,
+			"type": "blend2"
+		},
+		{
+			"generic_size": 1,
+			"name": "rotate",
+			"node_position": {
+				"x": -1083.89892578125,
+				"y": 482.287017822266
+			},
+			"parameters": {
+				"cx": 0.0,
+				"cy": 0.0,
+				"rotate": 0.0
+			},
+			"seed_int": 0,
+			"type": "rotate"
+		},
+		{
+			"name": "export",
+			"node_position": {
+				"x": -188.537719726563,
+				"y": 448.852874755859
+			},
+			"parameters": {
+				"format": 0.0,
+				"size": 10.0,
+				"suffix": "DatePalmTexture"
+			},
+			"seed_int": 0,
+			"type": "export"
+		},
+		{
+			"name": "decompose_2",
+			"node_position": {
+				"x": -675.557189941406,
+				"y": 349.923522949219
+			},
+			"parameters": {},
+			"seed_int": 0,
+			"type": "decompose"
+		},
+		{
+			"name": "anisotropic_kuwahara",
+			"node_position": {
+				"x": -1324.88366699219,
+				"y": 93.5345687866211
+			},
+			"parameters": {
+				"eccentricity": 2.0,
+				"resolution": 10.0,
+				"sharpness": 1.0,
+				"size": 32.0,
+				"uniformity": 8.0
+			},
+			"seed_int": 0,
+			"type": "anisotropic_kuwahara"
+		},
+		{
+			"name": "anisotropic_kuwahara_2",
+			"node_position": {
+				"x": -1278.45849609375,
+				"y": 672.844848632813
+			},
+			"parameters": {
+				"eccentricity": 2.0,
+				"resolution": 10.0,
+				"sharpness": 1.0,
+				"size": 32.0,
+				"uniformity": 8.0
+			},
+			"seed_int": 0,
+			"type": "anisotropic_kuwahara"
+		},
+		{
+			"name": "image",
+			"node_position": {
+				"x": -1774.42041015625,
+				"y": 80.4075622558594
+			},
+			"parameters": {
+				"clamp": false,
+				"filter": true,
+				"fix_ar": false,
+				"image": "C:/Users/Xander/Documents/Unity Projects/Water Test/Assets/Terrain/MeshDetails/MeshTextures/DatePalmColorTexture.png"
+			},
+			"seed_int": 0,
+			"type": "image"
+		}
+	],
+	"parameters": {},
+	"project_thumbnail": "UklGRtYEAABXRUJQVlA4WAoAAAAQAAAALwAALwAAQUxQSJQCAAANoCNteyJJevXrV9HAMpNX7Q9UrMd4gGEea5ksZmYGi3n3AG12ZIzVFT0X4BmrrOXdqqiUUlooyNIJImICmFOsBzh//bn89tcvAK6K1C9SVmbLdb1uM1Y0ZXysX6yVaIx1aRmvObyDqe3OZd3edRt/+PQkGmqR5K945gZIFWIwJFLELu3cv/LMWWPifFry8D0QxFomGoxAjK2Dj374ZtIwjxtd9BN4dcwrksL6lzZvGzg/mxtu+gavDeo0msLNn+xZdX4WN7z2PXyHuo36S5fvP+L8NB1teo/QZoEuNIv7VzVMkvKibwgtFqqhubxnIHFC4id8mwWrv/STbYn/q38Y32Hhzt+8+U0NIOUV96BkqLz04VmJSHwa38jB+PWPPCtRymtuQMlSObhyUmx1GN/Iw/jOvk+tNzuwZGrZ+UPJFlI2kpY2rnEdVTZU9rqCHln3+nSRfITusfObmHwMl43XR7LuyLkVJh9Du0n2vzXbyWSTzGj8l3TIeRh/GV+WTDbJDOBYN0o2UY5Bv0fOfSius/lYCljbuBQlk2iP/YErf9hZ2Uwq+z2u4tN9nWSySA3/FVXUkysHg2YR9HO0JPLsI+uTySA1xq8QIerZD18KmkHQx9ASCObNzTd7tzDfKY4az/9N2vbJpUEXFNo/34lJE6IO9iw3gy4ktKo70JLJwa3eXzS9W4BvV9fhRkz37sj9y5d6NTWl0Pn5DtyQWb1b3fPJzXg1NaTQ0OJO3JDZvQ62bX5pPUFkjhidjh87io6YN0h688NHD7ZIFWIwJFLEWgmfv4wxJfNH9OwzK/t3LlkmGozAse+/BPWJWoPIyU9/2Hhdr3tZp81oODjWL/4AjSV1xyi2XCv6x8bSZBz5v6tKZgdWUDggHAIAANANAJ0BKjAAMAA+kT6ZSCWjoqEquqwAsBIJZwDKu35KsCVBITPpEf4Hky+fP977gf8j/of+l63n67ewB+mxGk0nJr4Jm8tOcMkM3tR3WE5S+7n/HAXXjsTWX5wPfdbEE8oyCVd//jrKQefkV5U6LPEEy49Rlo6AAP78qPtgOaO3huBuqDib1Gkmv8RYZQPJiYuovny9ckcbpG/jH3NgdE+XUD9zjxFNal4AYb2d0YQnm3lzqtTjq7qqzkBGx3t+manjf9aWI85c9/qGTb/8OQVm9wYlOSsWHjKVHk3DMmoLX/8rxG75yT09xmL9VM84DZ/x3H+UkAghslycl1zl30oWi/2BBXeOOr2gmX2BSryWUEEifD3xn6ZeJ6QtqPuCL9sUS95d0SKCG/z/5CqIKI2L+c/rRqyBcK+MZXa+Njgo8B7yj0VkYRAd/U8wCbeXgv7ytES1mCar+vF/8uT+dupIPXfNlEQH/+GpmRCRG5gJMRDI/wpdO3qAA9pHzqcv8TH8ikPG9pN8VV30leEsR/puM75yjwKKQ0HafYVweNy+WvNcgN5cs5lhj6zHa5FL88bo3lrVqbhrb2gF7ARJwZwFrfhtfk5QuY0tj3/IZdWauocBRS3+U7zngqtZDME+xw5DfFt6vk9qwxPFm6mQB2y5oqV4SCF5iGN612+6oTEdjaeCs7GB5nEvDz2t12BeviEvw7o726aKbMmAAA==",
+	"seed_int": 0,
+	"shortdesc": "",
+	"type": "graph"
+}

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 6c74092cdbe35604881dd2ff60055ef6
+AssemblyDefinitionImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 435182
+  packageName: FFT Ocean for URP
+  packageVersion: 1.0
+  assetPath: Assets/FFTOcean/Demo/Scripts/FFTOcean.Demo.asmdef
+  uploadId: 1061316

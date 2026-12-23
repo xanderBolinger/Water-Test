@@ -1,0 +1,58 @@
+PEAK&TOWER FLORA ASSET LICENSE
+Version 1.0 · November 27, 2026
+
+Licensor: Large Holding Co., dba Peak&Tower
+Contact: flora@peakandtower.io
+
+1. Scope and grant. This license governs the Flora asset files and
+   accompanying documentation supplied with the product (the Assets).
+   Subject to these terms, Licensor grants the person or entity that
+   lawfully obtains the product a nonexclusive, worldwide, perpetual,
+   royalty-free, nontransferable license for one designated individual
+   to reproduce, use, and modify the Assets for personal and commercial
+   projects. The same terms apply to the free sampler and paid products.
+   An entity licensee may designate one individual to act on its behalf.
+   Each additional individual who uses or receives the editable Assets
+   needs their own license or written permission from Licensor.
+
+2. Finished work. The licensee may reproduce, display, distribute, and
+   sell finished renders, films, animations, games, and other client or
+   commercial deliverables incorporating the Assets. In an interactive
+   product, the Assets must be integrated into the finished work and
+   must not be provided through an asset download, export, or other
+   feature that makes them separately available for reuse. The licensee
+   retains rights in their original contributions to a finished work.
+
+3. Asset sharing. The licensee may keep working and backup copies for
+   their own authorized use. They may not sell, sublicense, publish, or
+   distribute the Assets, including modified versions, as standalone
+   downloads, reusable stock assets, competing libraries, or templates.
+   A client, contractor, or colleague receiving an editable project
+   that contains reusable Assets must hold their own license to those
+   Assets or have written permission from Licensor. This restriction
+   does not prevent delivery of finished work allowed by Section 2.
+
+4. Ownership and credit. Ownership of the Assets remains with Licensor
+   or its applicable rights holders. This license grants no right to
+   suggest endorsement, sponsorship, or affiliation. Credit is
+   appreciated and optional. Suggested credit: “Plant assets by
+   Peak&Tower Flora.”
+
+5. Material breach. If the licensee materially breaches these terms and
+   fails to cure the breach within 30 days after written notice,
+   Licensor may terminate the license. After termination, the licensee
+   must cease new use and distribution of the Assets and delete copies
+   under their control, except where retention is required by law.
+   Termination does not require the licensee to recall copies of finished
+   work lawfully distributed before termination.
+
+6. Disclaimer and liability. To the extent permitted by applicable law,
+   the Assets are provided “as is” without implied warranties of
+   merchantability or fitness for a particular purpose. Licensor is not
+   liable for indirect or consequential losses arising from use of the
+   Assets, and Licensor's aggregate liability arising from the Assets or
+   this license is limited to the amount the licensee paid for the
+   applicable product. These exclusions and limits do not apply where
+   liability cannot lawfully be limited or excluded. Nothing in this
+   license limits mandatory consumer rights or the remedies available
+   under applicable law or the terms governing the transaction.

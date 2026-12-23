@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 50b01983d636aa2449bebf0e288b930d
+AssemblyDefinitionImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 433534
+  packageName: "Stylized Tropical Water \u2013 Free (URP)"
+  packageVersion: 1.0.0
+  assetPath: Assets/StylizedWaterFree/Scripts/Runtime/StylizedWaterFree.Runtime.asmdef
+  uploadId: 1058066

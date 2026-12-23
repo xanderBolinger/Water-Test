@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Tropical_Test
+  m_Shader: {fileID: 4800000, guid: ba405ce2da8ab264b85a28679bde1617, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords:
+  - _USEDEPTH_ON
+  - _USEOPAQUE_ON
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _NormalA:
+        m_Texture: {fileID: 2800000, guid: 8ef8531a91e2be34dbd003a8bb00b257, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _NormalB:
+        m_Texture: {fileID: 2800000, guid: 87dd5a03f0e850f4c876065cfca9eda1, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _Clarity: 1
+    - _DebugView: 0
+    - _DepthDistance: 5
+    - _FallbackDepth: 3
+    - _FoamScale: 2.2
+    - _FoamSpeed: 0.16
+    - _FoamStrength: 0.85
+    - _FoamWidth: 0.3
+    - _NormalStrength: 0.3
+    - _ReflectionStrength: 0.75
+    - _RefractionStrength: 0.009
+    - _Roughness: 0.22
+    - _SunStrength: 0.28
+    - _UseDepth: 1
+    - _UseOpaque: 1
+    - _WaveAmplitude: 0.045
+    - _WaveLength: 6
+    - _WaveSpeed: 0.7
+    m_Colors:
+    - _Absorption: {r: 1.7, g: 0.38, b: 0.28, a: 0}
+    - _DeepColor: {r: 0.006, g: 0.23, b: 0.45, a: 1}
+    - _NormalScale: {r: 0.16, g: 0.31, b: 0, a: 0}
+    - _NormalSpeedA: {r: 0.012, g: 0.008, b: 0, a: 0}
+    - _NormalSpeedB: {r: -0.007, g: 0.014, b: 0, a: 0}
+    - _ShallowColor: {r: 0.035, g: 0.72, b: 0.81, a: 1}
+    - _WaveDirection: {r: 0.8, g: 0.6, b: 0, a: 0}
+  m_BuildTextureStacks: []

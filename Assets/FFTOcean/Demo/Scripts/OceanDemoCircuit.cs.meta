@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 040255bdcf122a34e9a4f3af0aea7cc0
+AssetOrigin:
+  serializedVersion: 1
+  productId: 435182
+  packageName: FFT Ocean for URP
+  packageVersion: 1.0
+  assetPath: Assets/FFTOcean/Demo/Scripts/OceanDemoCircuit.cs
+  uploadId: 1061316

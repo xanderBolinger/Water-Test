@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 980ddab299db3ff4d9fe3d6b01875ccb
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 435182
+  packageName: FFT Ocean for URP
+  packageVersion: 1.0
+  assetPath: Assets/FFTOcean/Demo/Materials/Sea Stack.mat
+  uploadId: 1061316

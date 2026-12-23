@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: f706936b828dc154ba5dc5e9259c9e05
+AssetOrigin:
+  serializedVersion: 1
+  productId: 435182
+  packageName: FFT Ocean for URP
+  packageVersion: 1.0
+  assetPath: Assets/FFTOcean/Runtime/Scripts/OceanFoamEmitter.cs
+  uploadId: 1061316

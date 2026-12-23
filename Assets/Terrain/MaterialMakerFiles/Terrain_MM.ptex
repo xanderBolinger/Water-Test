@@ -1,0 +1,318 @@
+{
+	"connections": [
+		{
+			"from": "decompose_2",
+			"from_port": 0,
+			"to": "combine",
+			"to_port": 0
+		},
+		{
+			"from": "decompose_2",
+			"from_port": 1,
+			"to": "combine",
+			"to_port": 1
+		},
+		{
+			"from": "decompose_2",
+			"from_port": 2,
+			"to": "combine",
+			"to_port": 2
+		},
+		{
+			"from": "anisotropic_kuwahara",
+			"from_port": 0,
+			"to": "decompose_2",
+			"to_port": 0
+		},
+		{
+			"from": "combine",
+			"from_port": 0,
+			"to": "export",
+			"to_port": 0
+		},
+		{
+			"from": "decompose_3",
+			"from_port": 0,
+			"to": "combine_2",
+			"to_port": 0
+		},
+		{
+			"from": "decompose_3",
+			"from_port": 1,
+			"to": "combine_2",
+			"to_port": 1
+		},
+		{
+			"from": "decompose_3",
+			"from_port": 2,
+			"to": "combine_2",
+			"to_port": 2
+		},
+		{
+			"from": "anisotropic_kuwahara_2",
+			"from_port": 0,
+			"to": "decompose_3",
+			"to_port": 0
+		},
+		{
+			"from": "decompose",
+			"from_port": 3,
+			"to": "anisotropic_kuwahara_3",
+			"to_port": 0
+		},
+		{
+			"from": "anisotropic_kuwahara_3",
+			"from_port": 0,
+			"to": "combine_2",
+			"to_port": 3
+		},
+		{
+			"from": "decompose_4",
+			"from_port": 3,
+			"to": "anisotropic_kuwahara_4",
+			"to_port": 0
+		},
+		{
+			"from": "anisotropic_kuwahara_4",
+			"from_port": 0,
+			"to": "combine",
+			"to_port": 3
+		},
+		{
+			"from": "image",
+			"from_port": 0,
+			"to": "decompose_4",
+			"to_port": 0
+		},
+		{
+			"from": "image",
+			"from_port": 0,
+			"to": "anisotropic_kuwahara",
+			"to_port": 0
+		}
+	],
+	"label": "Graph",
+	"longdesc": "",
+	"name": "_Node_1901",
+	"node_position": {
+		"x": 0.0,
+		"y": 0.0
+	},
+	"nodes": [
+		{
+			"export_paths": {},
+			"name": "Material",
+			"node_position": {
+				"x": 250.210906982422,
+				"y": -104.215019226074
+			},
+			"parameters": {
+				"albedo_color": {
+					"a": 1.0,
+					"b": 1.0,
+					"g": 1.0,
+					"r": 1.0,
+					"type": "Color"
+				},
+				"ao": 1.0,
+				"depth_scale": 0.5,
+				"emission_energy": 1.0,
+				"flags_transparent": true,
+				"metallic": 0.0,
+				"normal": 1.0,
+				"roughness": 1.0,
+				"size": 11.0,
+				"sss": 1.0
+			},
+			"seed_int": 0,
+			"type": "material"
+		},
+		{
+			"name": "combine",
+			"node_position": {
+				"x": -189.360229492188,
+				"y": 190.796478271484
+			},
+			"parameters": {},
+			"seed_int": 0,
+			"type": "combine"
+		},
+		{
+			"name": "decompose_2",
+			"node_position": {
+				"x": -451.382446289063,
+				"y": -59.6695518493652
+			},
+			"parameters": {},
+			"seed_int": 0,
+			"type": "decompose"
+		},
+		{
+			"name": "anisotropic_kuwahara",
+			"node_position": {
+				"x": -827.370239257813,
+				"y": -160.080581665039
+			},
+			"parameters": {
+				"eccentricity": 2.0,
+				"resolution": 10,
+				"sharpness": 0.5,
+				"size": 6.0,
+				"uniformity": 4.0
+			},
+			"seed_int": 0,
+			"type": "anisotropic_kuwahara"
+		},
+		{
+			"name": "export",
+			"node_position": {
+				"x": 331.819519042969,
+				"y": 251.604888916016
+			},
+			"parameters": {
+				"format": 0.0,
+				"size": 10,
+				"suffix": "MaritimeBushTexture_Kuwahara"
+			},
+			"seed_int": 0,
+			"type": "export"
+		},
+		{
+			"name": "image_3",
+			"node_position": {
+				"x": -1971.32153320313,
+				"y": 139.021438598633
+			},
+			"parameters": {
+				"clamp": false,
+				"filter": true,
+				"fix_ar": false,
+				"image": "C:/Users/Xander/Documents/Unity Projects/Water Test/Assets/Terrain/MeshDetails/MeshTextures/Bush5ColorTexture.png"
+			},
+			"seed_int": 0,
+			"type": "image"
+		},
+		{
+			"name": "export_2",
+			"node_position": {
+				"x": 386.530975341797,
+				"y": 423.984191894531
+			},
+			"parameters": {
+				"format": 0.0,
+				"size": 11.0,
+				"suffix": "KuwaharaNormalMap"
+			},
+			"seed_int": 0,
+			"type": "export"
+		},
+		{
+			"name": "decompose_3",
+			"node_position": {
+				"x": -493.597900390625,
+				"y": 321.84326171875
+			},
+			"parameters": {},
+			"seed_int": 0,
+			"type": "decompose"
+		},
+		{
+			"name": "combine_2",
+			"node_position": {
+				"x": -121.355590820313,
+				"y": 365.069244384766
+			},
+			"parameters": {},
+			"seed_int": 0,
+			"type": "combine"
+		},
+		{
+			"name": "anisotropic_kuwahara_2",
+			"node_position": {
+				"x": -859.905700683594,
+				"y": 295.242279052734
+			},
+			"parameters": {
+				"eccentricity": 2.0,
+				"resolution": 11.0,
+				"sharpness": 0.5,
+				"size": 12.0,
+				"uniformity": 4.0
+			},
+			"seed_int": 0,
+			"type": "anisotropic_kuwahara"
+		},
+		{
+			"name": "decompose",
+			"node_position": {
+				"x": -1128.8251953125,
+				"y": 403.373474121094
+			},
+			"parameters": {},
+			"seed_int": 0,
+			"type": "decompose"
+		},
+		{
+			"name": "anisotropic_kuwahara_3",
+			"node_position": {
+				"x": -841.927429199219,
+				"y": 489.968566894531
+			},
+			"parameters": {
+				"eccentricity": 2.0,
+				"resolution": 11.0,
+				"sharpness": 0.5,
+				"size": 12.0,
+				"uniformity": 4.0
+			},
+			"seed_int": 0,
+			"type": "anisotropic_kuwahara"
+		},
+		{
+			"name": "decompose_4",
+			"node_position": {
+				"x": -1095.6875,
+				"y": -26.2715473175049
+			},
+			"parameters": {},
+			"seed_int": 0,
+			"type": "decompose"
+		},
+		{
+			"name": "anisotropic_kuwahara_4",
+			"node_position": {
+				"x": -837.087341308594,
+				"y": 32.5884628295898
+			},
+			"parameters": {
+				"eccentricity": 2.0,
+				"resolution": 10,
+				"sharpness": 0.5,
+				"size": 32.0,
+				"uniformity": 4.0
+			},
+			"seed_int": 0,
+			"type": "anisotropic_kuwahara"
+		},
+		{
+			"name": "image",
+			"node_position": {
+				"x": -1375.79748535156,
+				"y": -105.621734619141
+			},
+			"parameters": {
+				"clamp": false,
+				"filter": true,
+				"fix_ar": false,
+				"image": "C:/Users/Xander/Documents/Unity Projects/Water Test/Assets/Terrain/MeshDetails/MeshTextures/MaritimeBushTexture.png"
+			},
+			"seed_int": 0,
+			"type": "image"
+		}
+	],
+	"parameters": {},
+	"project_thumbnail": "UklGRtYEAABXRUJQVlA4WAoAAAAQAAAALwAALwAAQUxQSJQCAAANoCNteyJJevXrV9HAMpNX7Q9UrMd4gGEea5ksZmYGi3n3AG12ZIzVFT0X4BmrrOXdqqiUUlooyNIJImICmFOsBzh//bn89tcvAK6K1C9SVmbLdb1uM1Y0ZXysX6yVaIx1aRmvObyDqe3OZd3edRt/+PQkGmqR5K945gZIFWIwJFLELu3cv/LMWWPifFry8D0QxFomGoxAjK2Dj374ZtIwjxtd9BN4dcwrksL6lzZvGzg/mxtu+gavDeo0msLNn+xZdX4WN7z2PXyHuo36S5fvP+L8NB1teo/QZoEuNIv7VzVMkvKibwgtFqqhubxnIHFC4id8mwWrv/STbYn/q38Y32Hhzt+8+U0NIOUV96BkqLz04VmJSHwa38jB+PWPPCtRymtuQMlSObhyUmx1GN/Iw/jOvk+tNzuwZGrZ+UPJFlI2kpY2rnEdVTZU9rqCHln3+nSRfITusfObmHwMl43XR7LuyLkVJh9Du0n2vzXbyWSTzGj8l3TIeRh/GV+WTDbJDOBYN0o2UY5Bv0fOfSius/lYCljbuBQlk2iP/YErf9hZ2Uwq+z2u4tN9nWSySA3/FVXUkysHg2YR9HO0JPLsI+uTySA1xq8QIerZD18KmkHQx9ASCObNzTd7tzDfKY4az/9N2vbJpUEXFNo/34lJE6IO9iw3gy4ktKo70JLJwa3eXzS9W4BvV9fhRkz37sj9y5d6NTWl0Pn5DtyQWb1b3fPJzXg1NaTQ0OJO3JDZvQ62bX5pPUFkjhidjh87io6YN0h688NHD7ZIFWIwJFLEWgmfv4wxJfNH9OwzK/t3LlkmGozAse+/BPWJWoPIyU9/2Hhdr3tZp81oODjWL/4AjSV1xyi2XCv6x8bSZBz5v6tKZgdWUDggHAIAANANAJ0BKjAAMAA+kT6ZSCWjoqEquqwAsBIJZwDKu35KsCVBITPpEf4Hky+fP977gf8j/of+l63n67ewB+mxGk0nJr4Jm8tOcMkM3tR3WE5S+7n/HAXXjsTWX5wPfdbEE8oyCVd//jrKQefkV5U6LPEEy49Rlo6AAP78qPtgOaO3huBuqDib1Gkmv8RYZQPJiYuovny9ckcbpG/jH3NgdE+XUD9zjxFNal4AYb2d0YQnm3lzqtTjq7qqzkBGx3t+manjf9aWI85c9/qGTb/8OQVm9wYlOSsWHjKVHk3DMmoLX/8rxG75yT09xmL9VM84DZ/x3H+UkAghslycl1zl30oWi/2BBXeOOr2gmX2BSryWUEEifD3xn6ZeJ6QtqPuCL9sUS95d0SKCG/z/5CqIKI2L+c/rRqyBcK+MZXa+Njgo8B7yj0VkYRAd/U8wCbeXgv7ytES1mCar+vF/8uT+dupIPXfNlEQH/+GpmRCRG5gJMRDI/wpdO3qAA9pHzqcv8TH8ikPG9pN8VV30leEsR/puM75yjwKKQ0HafYVweNy+WvNcgN5cs5lhj6zHa5FL88bo3lrVqbhrb2gF7ARJwZwFrfhtfk5QuY0tj3/IZdWauocBRS3+U7zngqtZDME+xw5DfFt6vk9qwxPFm6mQB2y5oqV4SCF5iGN612+6oTEdjaeCs7GB5nEvDz2t12BeviEvw7o726aKbMmAAA==",
+	"seed_int": 0,
+	"shortdesc": "",
+	"type": "graph"
+}

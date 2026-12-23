@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: e877e0f260a4ca148a8f33767898bbf9
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 433534
+  packageName: "Stylized Tropical Water \u2013 Free (URP)"
+  packageVersion: 1.0.0
+  assetPath: Assets/StylizedWaterFree/Editor/WaterMaterialInspector.cs
+  uploadId: 1058066

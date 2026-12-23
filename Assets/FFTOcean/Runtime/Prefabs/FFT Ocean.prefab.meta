@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 47c598f7a1d1bde42b87702375cfee31
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 435182
+  packageName: FFT Ocean for URP
+  packageVersion: 1.0
+  assetPath: Assets/FFTOcean/Runtime/Prefabs/FFT Ocean.prefab
+  uploadId: 1061316

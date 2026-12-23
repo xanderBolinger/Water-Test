@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 14f5276cf5fdc74408bc55bc2fd2cd7e
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 435182
+  packageName: FFT Ocean for URP
+  packageVersion: 1.0
+  assetPath: Assets/FFTOcean/Runtime/Materials/Ocean Surface.mat
+  uploadId: 1061316

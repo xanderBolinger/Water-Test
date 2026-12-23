@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: ba405ce2da8ab264b85a28679bde1617
+ShaderImporter:
+  externalObjects: {}
+  defaultTextures: []
+  nonModifiableTextures: []
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 433534
+  packageName: "Stylized Tropical Water \u2013 Free (URP)"
+  packageVersion: 1.0.0
+  assetPath: Assets/StylizedWaterFree/Shaders/StylizedWater.shader
+  uploadId: 1058066

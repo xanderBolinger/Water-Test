@@ -1,0 +1,52 @@
+#pragma kernel CSButterfly
+#pragma kernel CSFinalize
+
+int _Size;
+int _Stage;
+int _Horizontal;
+
+Texture2D<float4> _ButterflyTexture;
+Texture2D<float2> _InputTexture;
+RWTexture2D<float2> _OutputTexture;
+
+Texture2D<float2> _HeightSource;
+RWTexture2D<float> _HeightTexture;
+
+float2 ComplexMul(float2 a, float2 b)
+{
+    return float2(a.x * b.x - a.y * b.y, a.x * b.y + a.y * b.x);
+}
+
+[numthreads(8, 8, 1)]
+void CSButterfly(uint3 id : SV_DispatchThreadID)
+{
+    if (id.x >= (uint)_Size || id.y >= (uint)_Size)
+    {
+        return;
+    }
+
+    bool horizontal = _Horizontal == 1;
+    float4 butterfly = _ButterflyTexture[uint2(horizontal ? id.x : id.y, _Stage)];
+
+    float2 twiddle = butterfly.xy;
+    uint indexA = (uint)butterfly.z;
+    uint indexB = (uint)butterfly.w;
+
+    float2 a = horizontal ? _InputTexture[uint2(indexA, id.y)] : _InputTexture[uint2(id.x, indexA)];
+    float2 b = horizontal ? _InputTexture[uint2(indexB, id.y)] : _InputTexture[uint2(id.x, indexB)];
+
+    _OutputTexture[id.xy] = a + ComplexMul(twiddle, b);
+}
+
+[numthreads(8, 8, 1)]
+void CSFinalize(uint3 id : SV_DispatchThreadID)
+{
+    if (id.x >= (uint)_Size || id.y >= (uint)_Size)
+    {
+        return;
+    }
+
+    float sign = ((id.x + id.y) % 2 == 0) ? 1.0 : -1.0;
+    float2 value = _HeightSource[id.xy];
+    _HeightTexture[id.xy] = sign * value.x / (_Size * _Size);
+}

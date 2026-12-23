@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: e2397e6614e43ad42a5e0679b74f9c98
+ComputeShaderImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 435182
+  packageName: FFT Ocean for URP
+  packageVersion: 1.0
+  assetPath: Assets/FFTOcean/Runtime/Shaders/OceanSpectrum.compute
+  uploadId: 1061316

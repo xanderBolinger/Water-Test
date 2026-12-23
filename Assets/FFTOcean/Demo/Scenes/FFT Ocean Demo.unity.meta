@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: b7baa3cef09882941bec34a27a894109
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 435182
+  packageName: FFT Ocean for URP
+  packageVersion: 1.0
+  assetPath: Assets/FFTOcean/Demo/Scenes/FFT Ocean Demo.unity
+  uploadId: 1061316

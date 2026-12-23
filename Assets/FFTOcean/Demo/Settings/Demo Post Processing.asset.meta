@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: f80009263c9e7c645a30c63aac9710a7
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 435182
+  packageName: FFT Ocean for URP
+  packageVersion: 1.0
+  assetPath: Assets/FFTOcean/Demo/Settings/Demo Post Processing.asset
+  uploadId: 1061316

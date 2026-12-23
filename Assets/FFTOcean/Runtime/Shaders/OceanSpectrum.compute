@@ -1,0 +1,149 @@
+#pragma kernel CSGaussianNoise
+#pragma kernel CSPhillipsSpectrum
+#pragma kernel CSTimeEvolve
+
+static const float PI = 3.14159265;
+static const float TWO_PI = 6.2831853;
+static const float EPSILON = 0.000001;
+
+int _Size;
+float _PatchLength;
+float _Gravity;
+
+RWTexture2D<float2> _NoiseTexture;
+uint _Seed;
+
+Texture2D<float2> _NoiseTextureRead;
+Texture2D<float2> _NoiseTextureReadConj;
+RWTexture2D<float2> _H0Texture;
+RWTexture2D<float2> _H0MinusKTexture;
+float2 _WindDir;
+float _WindSpeed;
+float _Amplitude;
+float _KMin;
+float _KMax;
+
+Texture2D<float2> _H0Read;
+Texture2D<float2> _H0MinusKRead;
+RWTexture2D<float2> _HtTexture;
+RWTexture2D<float2> _DxTexture;
+RWTexture2D<float2> _DzTexture;
+float _SimulationTime;
+
+float2 WaveVector(int n, int m)
+{
+    return float2(
+        PI * (2.0 * n - _Size) / _PatchLength,
+        PI * (2.0 * m - _Size) / _PatchLength);
+}
+
+float2 ComplexMul(float2 a, float2 b)
+{
+    return float2(a.x * b.x - a.y * b.y, a.x * b.y + a.y * b.x);
+}
+
+float2 MultiplyByImaginary(float2 c, float s)
+{
+    return float2(-c.y * s, c.x * s);
+}
+
+float Hash(uint2 p, uint seed)
+{
+    uint h = p.x * 374761393u + p.y * 668265263u + seed * 2246822519u;
+    h = (h ^ (h >> 13)) * 3266489917u;
+    h = h ^ (h >> 16);
+    return float(h) / 4294967295.0;
+}
+
+float PhillipsSpectrum(int n, int m)
+{
+    float2 k = WaveVector(n, m);
+    float kLength = length(k);
+    if (kLength < EPSILON || kLength < _KMin || kLength > _KMax)
+    {
+        return 0.0;
+    }
+
+    float kLength2 = kLength * kLength;
+    float kLength4 = kLength2 * kLength2;
+
+    float kDotWind = dot(k / kLength, _WindDir);
+    float kDotWind2 = kDotWind * kDotWind;
+
+    float largestWave = (_WindSpeed * _WindSpeed) / _Gravity;
+    float largestWave2 = largestWave * largestWave;
+
+    float suppression = 0.001;
+    float smallWave2 = largestWave2 * suppression * suppression;
+
+    return _Amplitude * exp(-1.0 / (kLength2 * largestWave2)) / kLength4 * kDotWind2 * exp(-kLength2 * smallWave2);
+}
+
+[numthreads(8, 8, 1)]
+void CSGaussianNoise(uint3 id : SV_DispatchThreadID)
+{
+    if (id.x >= (uint)_Size || id.y >= (uint)_Size)
+    {
+        return;
+    }
+
+    float u1 = max(Hash(id.xy, _Seed), EPSILON);
+    float u2 = Hash(id.xy, _Seed + 1u);
+
+    float radius = sqrt(-2.0 * log(u1));
+    float theta = TWO_PI * u2;
+
+    _NoiseTexture[id.xy] = float2(radius * cos(theta), radius * sin(theta));
+}
+
+[numthreads(8, 8, 1)]
+void CSPhillipsSpectrum(uint3 id : SV_DispatchThreadID)
+{
+    if (id.x >= (uint)_Size || id.y >= (uint)_Size)
+    {
+        return;
+    }
+
+    float spectrum = PhillipsSpectrum((int)id.x, (int)id.y);
+    float scale = sqrt(spectrum * 0.5);
+
+    _H0Texture[id.xy] = _NoiseTextureRead[id.xy] * scale;
+    _H0MinusKTexture[id.xy] = _NoiseTextureReadConj[id.xy] * scale;
+}
+
+[numthreads(8, 8, 1)]
+void CSTimeEvolve(uint3 id : SV_DispatchThreadID)
+{
+    if (id.x >= (uint)_Size || id.y >= (uint)_Size)
+    {
+        return;
+    }
+
+    float2 k = WaveVector((int)id.x, (int)id.y);
+    float kLength = length(k);
+
+    float omega = sqrt(_Gravity * max(kLength, EPSILON));
+    float phase = omega * _SimulationTime;
+
+    float2 forward = float2(cos(phase), sin(phase));
+    float2 backward = float2(cos(phase), -sin(phase));
+
+    float2 h0 = _H0Read[id.xy];
+    float2 h0MinusConj = _H0MinusKRead[id.xy];
+    h0MinusConj.y = -h0MinusConj.y;
+
+    float2 height = ComplexMul(h0, forward) + ComplexMul(h0MinusConj, backward);
+    _HtTexture[id.xy] = height;
+
+    if (kLength > EPSILON)
+    {
+        float2 direction = k / kLength;
+        _DxTexture[id.xy] = MultiplyByImaginary(height, direction.x);
+        _DzTexture[id.xy] = MultiplyByImaginary(height, direction.y);
+    }
+    else
+    {
+        _DxTexture[id.xy] = float2(0.0, 0.0);
+        _DzTexture[id.xy] = float2(0.0, 0.0);
+    }
+}

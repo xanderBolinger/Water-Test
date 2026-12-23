@@ -1,0 +1,1292 @@
+{
+  "schema": "flora-asset-manifest/1",
+  "species_id": "cocos_nucifera",
+  "asset_version": "0.1.0",
+  "common_name": "Coconut",
+  "scientific_name": "Cocos nucifera",
+  "taxonomy_source": "https://www.gbif.org/species/2735117",
+  "family": "Arecaceae",
+  "aliases": [
+    "coconut"
+  ],
+  "biomes": [
+    "tropical-coastal",
+    "tropical-cultivated"
+  ],
+  "habitats": [
+    "littoral-forest",
+    "coastal-strand",
+    "cultivated-lowland"
+  ],
+  "habitat_sources": [
+    "https://manoa.hawaii.edu/hpicesu/techr/087.pdf#page=131"
+  ],
+  "distribution_reports": [
+    {
+      "locality": "Bismarck Archipelago",
+      "locationId": "tdwg:BIS",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Maluku",
+      "locationId": "tdwg:MOL",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "New Guinea",
+      "locationId": "tdwg:NWG",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Philippines",
+      "locationId": "tdwg:PHI",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Queensland",
+      "locationId": "tdwg:QLD",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Samoa",
+      "locationId": "tdwg:SAM",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Santa Cruz Is.",
+      "locationId": "tdwg:SCZ",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Solomon Is.",
+      "locationId": "tdwg:SOL",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Tokelau-Manihiki",
+      "locationId": "tdwg:TOK",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Tonga",
+      "locationId": "tdwg:TON",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Vanuatu",
+      "locationId": "tdwg:VAN",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Andaman Is.",
+      "locationId": "tdwg:AND",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Angola",
+      "locationId": "tdwg:ANG",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Ascension",
+      "locationId": "tdwg:ASC",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Assam",
+      "locationId": "tdwg:ASS",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Bahamas",
+      "locationId": "tdwg:BAH",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Bangladesh",
+      "locationId": "tdwg:BAN",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Benin",
+      "locationId": "tdwg:BEN",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Belize",
+      "locationId": "tdwg:BLZ",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Bolivia",
+      "locationId": "tdwg:BOL",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Borneo",
+      "locationId": "tdwg:BOR",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Brazil Northeast",
+      "locationId": "tdwg:BZE",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Brazil Southeast",
+      "locationId": "tdwg:BZL",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Brazil North",
+      "locationId": "tdwg:BZN",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Central African Republic",
+      "locationId": "tdwg:CAF",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Cayman Is.",
+      "locationId": "tdwg:CAY",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Cambodia",
+      "locationId": "tdwg:CBD",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Chagos Archipelago",
+      "locationId": "tdwg:CGS",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "China South-Central",
+      "locationId": "tdwg:CHC",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Hainan",
+      "locationId": "tdwg:CHH",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "China Southeast",
+      "locationId": "tdwg:CHS",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Cocos (Keeling) Is.",
+      "locationId": "tdwg:CKI",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Colombia",
+      "locationId": "tdwg:CLM",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Chile North",
+      "locationId": "tdwg:CLN",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Cameroon",
+      "locationId": "tdwg:CMN",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Comoros",
+      "locationId": "tdwg:COM",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Cook Is.",
+      "locationId": "tdwg:COO",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Costa Rica",
+      "locationId": "tdwg:COS",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Central American Pacific Is.",
+      "locationId": "tdwg:CPI",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Caroline Is.",
+      "locationId": "tdwg:CRL",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Cuba",
+      "locationId": "tdwg:CUB",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Dominican Republic",
+      "locationId": "tdwg:DOM",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Easter Is.",
+      "locationId": "tdwg:EAS",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "El Salvador",
+      "locationId": "tdwg:ELS",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Fiji",
+      "locationId": "tdwg:FIJ",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Florida",
+      "locationId": "tdwg:FLA",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "French Guiana",
+      "locationId": "tdwg:FRG",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Gabon",
+      "locationId": "tdwg:GAB",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Gambia",
+      "locationId": "tdwg:GAM",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Gulf of Guinea Is.",
+      "locationId": "tdwg:GGI",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Ghana",
+      "locationId": "tdwg:GHA",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Gilbert Is.",
+      "locationId": "tdwg:GIL",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Guinea-Bissau",
+      "locationId": "tdwg:GNB",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Guinea",
+      "locationId": "tdwg:GUI",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Haiti",
+      "locationId": "tdwg:HAI",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Hawaii",
+      "locationId": "tdwg:HAW",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Honduras",
+      "locationId": "tdwg:HON",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "India",
+      "locationId": "tdwg:IND",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Ivory Coast",
+      "locationId": "tdwg:IVO",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Jamaica",
+      "locationId": "tdwg:JAM",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Jawa",
+      "locationId": "tdwg:JAW",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Kenya",
+      "locationId": "tdwg:KEN",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Liberia",
+      "locationId": "tdwg:LBR",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Laccadive Is.",
+      "locationId": "tdwg:LDV",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Leeward Is.",
+      "locationId": "tdwg:LEE",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Line Is.",
+      "locationId": "tdwg:LIN",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Lesser Sunda Is.",
+      "locationId": "tdwg:LSI",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Mauritius",
+      "locationId": "tdwg:MAU",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Mozambique Channel Is.",
+      "locationId": "tdwg:MCI",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Marcus I.",
+      "locationId": "tdwg:MCS",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Madagascar",
+      "locationId": "tdwg:MDG",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Maldives",
+      "locationId": "tdwg:MDV",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Malaya",
+      "locationId": "tdwg:MLY",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Mozambique",
+      "locationId": "tdwg:MOZ",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Marianas",
+      "locationId": "tdwg:MRN",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Marquesas",
+      "locationId": "tdwg:MRQ",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Marshall Is.",
+      "locationId": "tdwg:MRS",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Mexico Southwest",
+      "locationId": "tdwg:MXS",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Mexico Southeast",
+      "locationId": "tdwg:MXT",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Myanmar",
+      "locationId": "tdwg:MYA",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Nicobar Is.",
+      "locationId": "tdwg:NCB",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Nigeria",
+      "locationId": "tdwg:NGA",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Nicaragua",
+      "locationId": "tdwg:NIC",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Nauru",
+      "locationId": "tdwg:NRU",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Niue",
+      "locationId": "tdwg:NUE",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "New Caledonia",
+      "locationId": "tdwg:NWC",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Ogasawara-shoto",
+      "locationId": "tdwg:OGA",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Phoenix Is.",
+      "locationId": "tdwg:PHX",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Puerto Rico",
+      "locationId": "tdwg:PUE",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Réunion",
+      "locationId": "tdwg:REU",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Society Is.",
+      "locationId": "tdwg:SCI",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "South China Sea",
+      "locationId": "tdwg:SCS",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Senegal",
+      "locationId": "tdwg:SEN",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    },
+    {
+      "locality": "Seychelles",
+      "locationId": "tdwg:SEY",
+      "establishmentMeans": "INTRODUCED",
+      "sourceTaxonKey": 296229599,
+      "source_url": "https://api.gbif.org/v1/species/2735117/distributions"
+    }
+  ],
+  "documented_localities": [
+    {
+      "place": "ofu",
+      "status": "documented",
+      "source_url": "https://manoa.hawaii.edu/hpicesu/techr/087.pdf#page=131",
+      "note": "W. Arthur Whistler, Botanical inventory, 1994, Ofu vegetation account."
+    },
+    {
+      "place": "ofu",
+      "status": "cultivated",
+      "source_url": "https://manoa.hawaii.edu/hpicesu/techr/087.pdf#page=130",
+      "note": "Ofu survey and cultivation context."
+    }
+  ],
+  "units": "metres",
+  "created_with_blender": "5.3.0",
+  "license_file": "../../LICENSE.txt",
+  "search_tags": [
+    "Coconut",
+    "Cocos nucifera",
+    "tropical coastal",
+    "tropical cultivated",
+    "littoral forest",
+    "coastal strand",
+    "cultivated lowland"
+  ],
+  "asset_count": 48,
+  "stages": {
+    "seedling": "Seedling",
+    "growing": "Growing",
+    "mature": "Mature",
+    "flowering": "Flowering",
+    "fruiting": "Fruiting",
+    "old": "Old",
+    "dying": "Dying",
+    "dead": "Dead"
+  },
+  "tiers": [
+    "proxy",
+    "hero"
+  ],
+  "variants": [
+    {
+      "id": "cocos_nucifera:seedling:proxy:352029429",
+      "collection": "Coconut Palm · Seedling · Proxy 01",
+      "stage": "seedling",
+      "stage_label": "Seedling",
+      "tier": "proxy",
+      "variant": 1,
+      "seed": 352029429,
+      "height_m": 0.8259,
+      "width_m": 0.4665,
+      "triangles": 378
+    },
+    {
+      "id": "cocos_nucifera:seedling:proxy:1118498239",
+      "collection": "Coconut Palm · Seedling · Proxy 02",
+      "stage": "seedling",
+      "stage_label": "Seedling",
+      "tier": "proxy",
+      "variant": 2,
+      "seed": 1118498239,
+      "height_m": 0.8313,
+      "width_m": 0.4591,
+      "triangles": 378
+    },
+    {
+      "id": "cocos_nucifera:seedling:proxy:1256772394",
+      "collection": "Coconut Palm · Seedling · Proxy 03",
+      "stage": "seedling",
+      "stage_label": "Seedling",
+      "tier": "proxy",
+      "variant": 3,
+      "seed": 1256772394,
+      "height_m": 0.8303,
+      "width_m": 0.4989,
+      "triangles": 378
+    },
+    {
+      "id": "cocos_nucifera:growing:proxy:352029429",
+      "collection": "Coconut Palm · Growing · Proxy 01",
+      "stage": "growing",
+      "stage_label": "Growing",
+      "tier": "proxy",
+      "variant": 1,
+      "seed": 352029429,
+      "height_m": 9.4579,
+      "width_m": 8.3244,
+      "triangles": 4662
+    },
+    {
+      "id": "cocos_nucifera:growing:proxy:1118498239",
+      "collection": "Coconut Palm · Growing · Proxy 02",
+      "stage": "growing",
+      "stage_label": "Growing",
+      "tier": "proxy",
+      "variant": 2,
+      "seed": 1118498239,
+      "height_m": 9.1498,
+      "width_m": 8.3218,
+      "triangles": 4830
+    },
+    {
+      "id": "cocos_nucifera:growing:proxy:1256772394",
+      "collection": "Coconut Palm · Growing · Proxy 03",
+      "stage": "growing",
+      "stage_label": "Growing",
+      "tier": "proxy",
+      "variant": 3,
+      "seed": 1256772394,
+      "height_m": 9.651,
+      "width_m": 9.0185,
+      "triangles": 4662
+    },
+    {
+      "id": "cocos_nucifera:mature:proxy:352029429",
+      "collection": "Coconut Palm · Mature · Proxy 01",
+      "stage": "mature",
+      "stage_label": "Mature",
+      "tier": "proxy",
+      "variant": 1,
+      "seed": 352029429,
+      "height_m": 11.9321,
+      "width_m": 8.673,
+      "triangles": 5894
+    },
+    {
+      "id": "cocos_nucifera:mature:proxy:1118498239",
+      "collection": "Coconut Palm · Mature · Proxy 02",
+      "stage": "mature",
+      "stage_label": "Mature",
+      "tier": "proxy",
+      "variant": 2,
+      "seed": 1118498239,
+      "height_m": 11.7052,
+      "width_m": 8.8314,
+      "triangles": 6114
+    },
+    {
+      "id": "cocos_nucifera:mature:proxy:1256772394",
+      "collection": "Coconut Palm · Mature · Proxy 03",
+      "stage": "mature",
+      "stage_label": "Mature",
+      "tier": "proxy",
+      "variant": 3,
+      "seed": 1256772394,
+      "height_m": 12.1342,
+      "width_m": 9.5915,
+      "triangles": 6082
+    },
+    {
+      "id": "cocos_nucifera:flowering:proxy:352029429",
+      "collection": "Coconut Palm · Flowering · Proxy 01",
+      "stage": "flowering",
+      "stage_label": "Flowering",
+      "tier": "proxy",
+      "variant": 1,
+      "seed": 352029429,
+      "height_m": 11.9321,
+      "width_m": 8.673,
+      "triangles": 7628
+    },
+    {
+      "id": "cocos_nucifera:flowering:proxy:1118498239",
+      "collection": "Coconut Palm · Flowering · Proxy 02",
+      "stage": "flowering",
+      "stage_label": "Flowering",
+      "tier": "proxy",
+      "variant": 2,
+      "seed": 1118498239,
+      "height_m": 11.7052,
+      "width_m": 8.8314,
+      "triangles": 7570
+    },
+    {
+      "id": "cocos_nucifera:flowering:proxy:1256772394",
+      "collection": "Coconut Palm · Flowering · Proxy 03",
+      "stage": "flowering",
+      "stage_label": "Flowering",
+      "tier": "proxy",
+      "variant": 3,
+      "seed": 1256772394,
+      "height_m": 12.1342,
+      "width_m": 9.5915,
+      "triangles": 7816
+    },
+    {
+      "id": "cocos_nucifera:fruiting:proxy:352029429",
+      "collection": "Coconut Palm · Fruiting · Proxy 01",
+      "stage": "fruiting",
+      "stage_label": "Fruiting",
+      "tier": "proxy",
+      "variant": 1,
+      "seed": 352029429,
+      "height_m": 11.9321,
+      "width_m": 8.673,
+      "triangles": 11676
+    },
+    {
+      "id": "cocos_nucifera:fruiting:proxy:1118498239",
+      "collection": "Coconut Palm · Fruiting · Proxy 02",
+      "stage": "fruiting",
+      "stage_label": "Fruiting",
+      "tier": "proxy",
+      "variant": 2,
+      "seed": 1118498239,
+      "height_m": 11.7052,
+      "width_m": 8.8314,
+      "triangles": 11330
+    },
+    {
+      "id": "cocos_nucifera:fruiting:proxy:1256772394",
+      "collection": "Coconut Palm · Fruiting · Proxy 03",
+      "stage": "fruiting",
+      "stage_label": "Fruiting",
+      "tier": "proxy",
+      "variant": 3,
+      "seed": 1256772394,
+      "height_m": 12.1342,
+      "width_m": 9.5915,
+      "triangles": 12008
+    },
+    {
+      "id": "cocos_nucifera:old:proxy:352029429",
+      "collection": "Coconut Palm · Old · Proxy 01",
+      "stage": "old",
+      "stage_label": "Old",
+      "tier": "proxy",
+      "variant": 1,
+      "seed": 352029429,
+      "height_m": 16.9922,
+      "width_m": 8.5721,
+      "triangles": 4956
+    },
+    {
+      "id": "cocos_nucifera:old:proxy:1118498239",
+      "collection": "Coconut Palm · Old · Proxy 02",
+      "stage": "old",
+      "stage_label": "Old",
+      "tier": "proxy",
+      "variant": 2,
+      "seed": 1118498239,
+      "height_m": 16.833,
+      "width_m": 8.756,
+      "triangles": 5288
+    },
+    {
+      "id": "cocos_nucifera:old:proxy:1256772394",
+      "collection": "Coconut Palm · Old · Proxy 03",
+      "stage": "old",
+      "stage_label": "Old",
+      "tier": "proxy",
+      "variant": 3,
+      "seed": 1256772394,
+      "height_m": 17.1213,
+      "width_m": 7.7663,
+      "triangles": 5240
+    },
+    {
+      "id": "cocos_nucifera:dying:proxy:352029429",
+      "collection": "Coconut Palm · Dying · Proxy 01",
+      "stage": "dying",
+      "stage_label": "Dying",
+      "tier": "proxy",
+      "variant": 1,
+      "seed": 352029429,
+      "height_m": 15.8237,
+      "width_m": 7.8561,
+      "triangles": 2784
+    },
+    {
+      "id": "cocos_nucifera:dying:proxy:1118498239",
+      "collection": "Coconut Palm · Dying · Proxy 02",
+      "stage": "dying",
+      "stage_label": "Dying",
+      "tier": "proxy",
+      "variant": 2,
+      "seed": 1118498239,
+      "height_m": 15.7198,
+      "width_m": 7.7942,
+      "triangles": 2848
+    },
+    {
+      "id": "cocos_nucifera:dying:proxy:1256772394",
+      "collection": "Coconut Palm · Dying · Proxy 03",
+      "stage": "dying",
+      "stage_label": "Dying",
+      "tier": "proxy",
+      "variant": 3,
+      "seed": 1256772394,
+      "height_m": 15.9964,
+      "width_m": 6.5453,
+      "triangles": 2864
+    },
+    {
+      "id": "cocos_nucifera:dead:proxy:352029429",
+      "collection": "Coconut Palm · Dead · Proxy 01",
+      "stage": "dead",
+      "stage_label": "Dead",
+      "tier": "proxy",
+      "variant": 1,
+      "seed": 352029429,
+      "height_m": 10.912,
+      "width_m": 5.4113,
+      "triangles": 528
+    },
+    {
+      "id": "cocos_nucifera:dead:proxy:1118498239",
+      "collection": "Coconut Palm · Dead · Proxy 02",
+      "stage": "dead",
+      "stage_label": "Dead",
+      "tier": "proxy",
+      "variant": 2,
+      "seed": 1118498239,
+      "height_m": 10.8779,
+      "width_m": 6.0029,
+      "triangles": 528
+    },
+    {
+      "id": "cocos_nucifera:dead:proxy:1256772394",
+      "collection": "Coconut Palm · Dead · Proxy 03",
+      "stage": "dead",
+      "stage_label": "Dead",
+      "tier": "proxy",
+      "variant": 3,
+      "seed": 1256772394,
+      "height_m": 10.794,
+      "width_m": 5.9924,
+      "triangles": 528
+    },
+    {
+      "id": "cocos_nucifera:seedling:hero:352029429",
+      "collection": "Coconut Palm · Seedling · Hero 01",
+      "stage": "seedling",
+      "stage_label": "Seedling",
+      "tier": "hero",
+      "variant": 1,
+      "seed": 352029429,
+      "height_m": 0.8269,
+      "width_m": 0.4642,
+      "triangles": 1998
+    },
+    {
+      "id": "cocos_nucifera:seedling:hero:1118498239",
+      "collection": "Coconut Palm · Seedling · Hero 02",
+      "stage": "seedling",
+      "stage_label": "Seedling",
+      "tier": "hero",
+      "variant": 2,
+      "seed": 1118498239,
+      "height_m": 0.8323,
+      "width_m": 0.4533,
+      "triangles": 1998
+    },
+    {
+      "id": "cocos_nucifera:seedling:hero:1256772394",
+      "collection": "Coconut Palm · Seedling · Hero 03",
+      "stage": "seedling",
+      "stage_label": "Seedling",
+      "tier": "hero",
+      "variant": 3,
+      "seed": 1256772394,
+      "height_m": 0.8313,
+      "width_m": 0.4941,
+      "triangles": 1998
+    },
+    {
+      "id": "cocos_nucifera:growing:hero:352029429",
+      "collection": "Coconut Palm · Growing · Hero 01",
+      "stage": "growing",
+      "stage_label": "Growing",
+      "tier": "hero",
+      "variant": 1,
+      "seed": 352029429,
+      "height_m": 9.489,
+      "width_m": 8.3483,
+      "triangles": 126586
+    },
+    {
+      "id": "cocos_nucifera:growing:hero:1118498239",
+      "collection": "Coconut Palm · Growing · Hero 02",
+      "stage": "growing",
+      "stage_label": "Growing",
+      "tier": "hero",
+      "variant": 2,
+      "seed": 1118498239,
+      "height_m": 9.1819,
+      "width_m": 8.4015,
+      "triangles": 133450
+    },
+    {
+      "id": "cocos_nucifera:growing:hero:1256772394",
+      "collection": "Coconut Palm · Growing · Hero 03",
+      "stage": "growing",
+      "stage_label": "Growing",
+      "tier": "hero",
+      "variant": 3,
+      "seed": 1256772394,
+      "height_m": 9.6846,
+      "width_m": 9.0554,
+      "triangles": 129354
+    },
+    {
+      "id": "cocos_nucifera:mature:hero:352029429",
+      "collection": "Coconut Palm · Mature · Hero 01",
+      "stage": "mature",
+      "stage_label": "Mature",
+      "tier": "hero",
+      "variant": 1,
+      "seed": 352029429,
+      "height_m": 11.9878,
+      "width_m": 8.743,
+      "triangles": 171470
+    },
+    {
+      "id": "cocos_nucifera:mature:hero:1118498239",
+      "collection": "Coconut Palm · Mature · Hero 02",
+      "stage": "mature",
+      "stage_label": "Mature",
+      "tier": "hero",
+      "variant": 2,
+      "seed": 1118498239,
+      "height_m": 11.7639,
+      "width_m": 8.864,
+      "triangles": 180598
+    },
+    {
+      "id": "cocos_nucifera:mature:hero:1256772394",
+      "collection": "Coconut Palm · Mature · Hero 03",
+      "stage": "mature",
+      "stage_label": "Mature",
+      "tier": "hero",
+      "variant": 3,
+      "seed": 1256772394,
+      "height_m": 12.1823,
+      "width_m": 9.6979,
+      "triangles": 175158
+    },
+    {
+      "id": "cocos_nucifera:flowering:hero:352029429",
+      "collection": "Coconut Palm · Flowering · Hero 01",
+      "stage": "flowering",
+      "stage_label": "Flowering",
+      "tier": "hero",
+      "variant": 1,
+      "seed": 352029429,
+      "height_m": 11.9878,
+      "width_m": 8.743,
+      "triangles": 206342
+    },
+    {
+      "id": "cocos_nucifera:flowering:hero:1118498239",
+      "collection": "Coconut Palm · Flowering · Hero 02",
+      "stage": "flowering",
+      "stage_label": "Flowering",
+      "tier": "hero",
+      "variant": 2,
+      "seed": 1118498239,
+      "height_m": 11.7639,
+      "width_m": 8.864,
+      "triangles": 224378
+    },
+    {
+      "id": "cocos_nucifera:flowering:hero:1256772394",
+      "collection": "Coconut Palm · Flowering · Hero 03",
+      "stage": "flowering",
+      "stage_label": "Flowering",
+      "tier": "hero",
+      "variant": 3,
+      "seed": 1256772394,
+      "height_m": 12.1823,
+      "width_m": 9.6979,
+      "triangles": 207702
+    },
+    {
+      "id": "cocos_nucifera:fruiting:hero:352029429",
+      "collection": "Coconut Palm · Fruiting · Hero 01",
+      "stage": "fruiting",
+      "stage_label": "Fruiting",
+      "tier": "hero",
+      "variant": 1,
+      "seed": 352029429,
+      "height_m": 11.9878,
+      "width_m": 8.743,
+      "triangles": 250476
+    },
+    {
+      "id": "cocos_nucifera:fruiting:hero:1118498239",
+      "collection": "Coconut Palm · Fruiting · Hero 02",
+      "stage": "fruiting",
+      "stage_label": "Fruiting",
+      "tier": "hero",
+      "variant": 2,
+      "seed": 1118498239,
+      "height_m": 11.7639,
+      "width_m": 8.864,
+      "triangles": 265488
+    },
+    {
+      "id": "cocos_nucifera:fruiting:hero:1256772394",
+      "collection": "Coconut Palm · Fruiting · Hero 03",
+      "stage": "fruiting",
+      "stage_label": "Fruiting",
+      "tier": "hero",
+      "variant": 3,
+      "seed": 1256772394,
+      "height_m": 12.1823,
+      "width_m": 9.6979,
+      "triangles": 253420
+    },
+    {
+      "id": "cocos_nucifera:old:hero:352029429",
+      "collection": "Coconut Palm · Old · Hero 01",
+      "stage": "old",
+      "stage_label": "Old",
+      "tier": "hero",
+      "variant": 1,
+      "seed": 352029429,
+      "height_m": 17.064,
+      "width_m": 8.8299,
+      "triangles": 127642
+    },
+    {
+      "id": "cocos_nucifera:old:hero:1118498239",
+      "collection": "Coconut Palm · Old · Hero 02",
+      "stage": "old",
+      "stage_label": "Old",
+      "tier": "hero",
+      "variant": 2,
+      "seed": 1118498239,
+      "height_m": 16.8994,
+      "width_m": 8.5685,
+      "triangles": 136188
+    },
+    {
+      "id": "cocos_nucifera:old:hero:1256772394",
+      "collection": "Coconut Palm · Old · Hero 03",
+      "stage": "old",
+      "stage_label": "Old",
+      "tier": "hero",
+      "variant": 3,
+      "seed": 1256772394,
+      "height_m": 17.187,
+      "width_m": 8.0743,
+      "triangles": 131792
+    },
+    {
+      "id": "cocos_nucifera:dying:hero:352029429",
+      "collection": "Coconut Palm · Dying · Hero 01",
+      "stage": "dying",
+      "stage_label": "Dying",
+      "tier": "hero",
+      "variant": 1,
+      "seed": 352029429,
+      "height_m": 15.694,
+      "width_m": 8.1952,
+      "triangles": 73376
+    },
+    {
+      "id": "cocos_nucifera:dying:hero:1118498239",
+      "collection": "Coconut Palm · Dying · Hero 02",
+      "stage": "dying",
+      "stage_label": "Dying",
+      "tier": "hero",
+      "variant": 2,
+      "seed": 1118498239,
+      "height_m": 15.5911,
+      "width_m": 7.6231,
+      "triangles": 77152
+    },
+    {
+      "id": "cocos_nucifera:dying:hero:1256772394",
+      "collection": "Coconut Palm · Dying · Hero 03",
+      "stage": "dying",
+      "stage_label": "Dying",
+      "tier": "hero",
+      "variant": 3,
+      "seed": 1256772394,
+      "height_m": 15.8732,
+      "width_m": 7.2262,
+      "triangles": 75648
+    },
+    {
+      "id": "cocos_nucifera:dead:hero:352029429",
+      "collection": "Coconut Palm · Dead · Hero 01",
+      "stage": "dead",
+      "stage_label": "Dead",
+      "tier": "hero",
+      "variant": 1,
+      "seed": 352029429,
+      "height_m": 10.9683,
+      "width_m": 6.4996,
+      "triangles": 11680
+    },
+    {
+      "id": "cocos_nucifera:dead:hero:1118498239",
+      "collection": "Coconut Palm · Dead · Hero 02",
+      "stage": "dead",
+      "stage_label": "Dead",
+      "tier": "hero",
+      "variant": 2,
+      "seed": 1118498239,
+      "height_m": 10.9926,
+      "width_m": 6.6991,
+      "triangles": 11616
+    },
+    {
+      "id": "cocos_nucifera:dead:hero:1256772394",
+      "collection": "Coconut Palm · Dead · Hero 03",
+      "stage": "dead",
+      "stage_label": "Dead",
+      "tier": "hero",
+      "variant": 3,
+      "seed": 1256772394,
+      "height_m": 10.9093,
+      "width_m": 6.9349,
+      "triangles": 11488
+    }
+  ]
+}

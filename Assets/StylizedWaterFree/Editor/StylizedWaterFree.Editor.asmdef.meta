@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 659e77822669ddf438bbccbb67d1b7d4
+AssemblyDefinitionImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 433534
+  packageName: "Stylized Tropical Water \u2013 Free (URP)"
+  packageVersion: 1.0.0
+  assetPath: Assets/StylizedWaterFree/Editor/StylizedWaterFree.Editor.asmdef
+  uploadId: 1058066

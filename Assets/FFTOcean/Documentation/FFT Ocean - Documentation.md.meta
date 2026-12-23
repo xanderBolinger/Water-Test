@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: fb8a43cf35c8fe549bd406296ddacb53
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 435182
+  packageName: FFT Ocean for URP
+  packageVersion: 1.0
+  assetPath: Assets/FFTOcean/Documentation/FFT Ocean - Documentation.md
+  uploadId: 1061316

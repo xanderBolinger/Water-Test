@@ -1,0 +1,835 @@
+{
+  "models": [
+    {
+      "name": "Beach_Boulder_0",
+      "center": {
+        "x": 0.00736677647,
+        "y": 0.172106564,
+        "z": 0.0,
+        "normalized": {
+          "x": 0.0427644178,
+          "y": 0.9990851,
+          "z": 0.0,
+          "normalized": {
+            "x": 0.04276442,
+            "y": 0.9990852,
+            "z": 0.0,
+            "magnitude": 1.0,
+            "sqrMagnitude": 1.0
+          },
+          "magnitude": 0.99999994,
+          "sqrMagnitude": 0.9999999
+        },
+        "magnitude": 0.172264159,
+        "sqrMagnitude": 0.0296749379
+      },
+      "size": {
+        "x": 2.28465414,
+        "y": 1.54421318,
+        "z": 1.98858249,
+        "normalized": {
+          "x": 0.6719949,
+          "y": 0.4542059,
+          "z": 0.5849101,
+          "magnitude": 1.0,
+          "sqrMagnitude": 1.0
+        },
+        "magnitude": 3.39980865,
+        "sqrMagnitude": 11.5587
+      }
+    },
+    {
+      "name": "Beach_Boulder_1",
+      "center": {
+        "x": -0.009288967,
+        "y": 0.137118071,
+        "z": 0.0,
+        "normalized": {
+          "x": -0.06758937,
+          "y": 0.9977132,
+          "z": 0.0,
+          "magnitude": 1.0,
+          "sqrMagnitude": 0.99999994
+        },
+        "magnitude": 0.137432352,
+        "sqrMagnitude": 0.01888765
+      },
+      "size": {
+        "x": 2.3893137,
+        "y": 1.47423625,
+        "z": 2.0231514,
+        "normalized": {
+          "x": 0.6904454,
+          "y": 0.4260134,
+          "z": 0.584634662,
+          "magnitude": 1.0,
+          "sqrMagnitude": 1.0
+        },
+        "magnitude": 3.46053958,
+        "sqrMagnitude": 11.9753342
+      }
+    },
+    {
+      "name": "Beach_Boulder_2",
+      "center": {
+        "x": -0.00366461277,
+        "y": 0.1713168,
+        "z": 0.0,
+        "normalized": {
+          "x": -0.0213859621,
+          "y": 0.9997713,
+          "z": 0.0,
+          "magnitude": 1.0,
+          "sqrMagnitude": 1.0
+        },
+        "magnitude": 0.171356,
+        "sqrMagnitude": 0.029362876
+      },
+      "size": {
+        "x": 2.28616834,
+        "y": 1.54263365,
+        "z": 1.95208144,
+        "normalized": {
+          "x": 0.676603138,
+          "y": 0.456550241,
+          "z": 0.5777284,
+          "magnitude": 1.0,
+          "sqrMagnitude": 1.0
+        },
+        "magnitude": 3.37889123,
+        "sqrMagnitude": 11.4169064
+      }
+    },
+    {
+      "name": "Broadleaf_Cluster",
+      "center": {
+        "x": 0.167181581,
+        "y": 0.471141636,
+        "z": 0.160381824,
+        "normalized": {
+          "x": 0.318428725,
+          "y": 0.8973777,
+          "z": 0.3054773,
+          "magnitude": 1.0,
+          "sqrMagnitude": 1.0
+        },
+        "magnitude": 0.5250204,
+        "sqrMagnitude": 0.275646448
+      },
+      "size": {
+        "x": 2.115257,
+        "y": 0.9422833,
+        "z": 1.99526978,
+        "normalized": {
+          "x": 0.6920106,
+          "y": 0.308269858,
+          "z": 0.6527565,
+          "magnitude": 1.0,
+          "sqrMagnitude": 1.0
+        },
+        "magnitude": 3.056683,
+        "sqrMagnitude": 9.343311
+      }
+    },
+    {
+      "name": "Frangipani_Cream",
+      "center": {
+        "x": 0.0644190162,
+        "y": 0.512300253,
+        "z": -0.09999998,
+        "normalized": {
+          "x": 0.122486137,
+          "y": 0.9740863,
+          "z": -0.190139681,
+          "magnitude": 1.0,
+          "sqrMagnitude": 1.0
+        },
+        "magnitude": 0.525929034,
+        "sqrMagnitude": 0.276601344
+      },
+      "size": {
+        "x": 0.841161966,
+        "y": 1.024606,
+        "z": 0.5458014,
+        "normalized": {
+          "x": 0.5867393,
+          "y": 0.7146978,
+          "z": 0.3807152,
+          "magnitude": 1.0,
+          "sqrMagnitude": 1.0
+        },
+        "magnitude": 1.43362129,
+        "sqrMagnitude": 2.05527
+      }
+    },
+    {
+      "name": "Hibiscus_Coral",
+      "center": {
+        "x": 0.0644190162,
+        "y": 0.512300253,
+        "z": -0.09999998,
+        "normalized": {
+          "x": 0.122486137,
+          "y": 0.9740863,
+          "z": -0.190139681,
+          "magnitude": 1.0,
+          "sqrMagnitude": 1.0
+        },
+        "magnitude": 0.525929034,
+        "sqrMagnitude": 0.276601344
+      },
+      "size": {
+        "x": 0.841161966,
+        "y": 1.024606,
+        "z": 0.5458014,
+        "normalized": {
+          "x": 0.5867393,
+          "y": 0.7146978,
+          "z": 0.3807152,
+          "magnitude": 1.0,
+          "sqrMagnitude": 1.0
+        },
+        "magnitude": 1.43362129,
+        "sqrMagnitude": 2.05527
+      }
+    },
+    {
+      "name": "Island_Sand_Shelf",
+      "center": {
+        "x": 4.0,
+        "y": -3.394607,
+        "z": 8.0,
+        "normalized": {
+          "x": 0.418113351,
+          "y": -0.354832619,
+          "z": 0.8362267,
+          "magnitude": 1.0,
+          "sqrMagnitude": 1.0
+        },
+        "magnitude": 9.566784,
+        "sqrMagnitude": 91.52335
+      },
+      "size": {
+        "x": 800.0002,
+        "y": 11.2107859,
+        "z": 800.0002,
+        "normalized": {
+          "x": 0.7070721,
+          "y": 0.00990854,
+          "z": 0.7070721,
+          "magnitude": 1.0,
+          "sqrMagnitude": 1.0
+        },
+        "magnitude": 1131.42664,
+        "sqrMagnitude": 1280126.25
+      }
+    },
+    {
+      "name": "Palm_0_Fronds",
+      "center": {
+        "x": -2.227233,
+        "y": 6.74531555,
+        "z": 1.01352108,
+        "normalized": {
+          "x": -0.3103963,
+          "y": 0.9400548,
+          "z": 0.14124845,
+          "magnitude": 1.0,
+          "sqrMagnitude": 1.0
+        },
+        "magnitude": 7.17544937,
+        "sqrMagnitude": 51.487072
+      },
+      "size": {
+        "x": 7.18585968,
+        "y": 2.52394152,
+        "z": 6.75869274,
+        "normalized": {
+          "x": 0.705695,
+          "y": 0.247866362,
+          "z": 0.6637446,
+          "magnitude": 1.0,
+          "sqrMagnitude": 1.00000012
+        },
+        "magnitude": 10.1826706,
+        "sqrMagnitude": 103.68679
+      }
+    },
+    {
+      "name": "Palm_0_Rachis",
+      "center": {
+        "x": -2.227285,
+        "y": 6.70713329,
+        "z": 1.01950729,
+        "normalized": {
+          "x": -0.31192562,
+          "y": 0.939317048,
+          "z": 0.14277941,
+          "magnitude": 1.0,
+          "sqrMagnitude": 1.00000012
+        },
+        "magnitude": 7.140436,
+        "sqrMagnitude": 50.98583
+      },
+      "size": {
+        "x": 7.19391727,
+        "y": 2.45335484,
+        "z": 6.753459,
+        "normalized": {
+          "x": 0.7075317,
+          "y": 0.241290838,
+          "z": 0.664212,
+          "normalized": {
+            "x": 0.70753175,
+            "y": 0.241290852,
+            "z": 0.664212048,
+            "magnitude": 1.0,
+            "sqrMagnitude": 1.00000012
+          },
+          "magnitude": 0.99999994,
+          "sqrMagnitude": 0.99999994
+        },
+        "magnitude": 10.1676254,
+        "sqrMagnitude": 103.380608
+      }
+    },
+    {
+      "name": "Palm_0_Trunk",
+      "center": {
+        "x": -0.9541418,
+        "y": 3.19837785,
+        "z": 0.128889158,
+        "normalized": {
+          "x": -0.285658121,
+          "y": 0.95755434,
+          "z": 0.0385878049,
+          "normalized": {
+            "x": -0.285658151,
+            "y": 0.9575544,
+            "z": 0.03858781,
+            "magnitude": 1.0,
+            "sqrMagnitude": 1.0
+          },
+          "magnitude": 0.99999994,
+          "sqrMagnitude": 0.9999999
+        },
+        "magnitude": 3.34015274,
+        "sqrMagnitude": 11.15662
+      },
+      "size": {
+        "x": 2.54141,
+        "y": 6.418509,
+        "z": 0.8912784,
+        "normalized": {
+          "x": 0.365111947,
+          "y": 0.9221158,
+          "z": 0.1280456,
+          "magnitude": 1.0,
+          "sqrMagnitude": 0.99999994
+        },
+        "magnitude": 6.96063232,
+        "sqrMagnitude": 48.4504
+      }
+    },
+    {
+      "name": "Palm_1_Fronds",
+      "center": {
+        "x": 2.45867872,
+        "y": 8.337724,
+        "z": -0.03608775,
+        "normalized": {
+          "x": 0.282842219,
+          "y": 0.9591575,
+          "z": -0.00415147329,
+          "magnitude": 1.0,
+          "sqrMagnitude": 1.00000012
+        },
+        "magnitude": 8.692758,
+        "sqrMagnitude": 75.56404
+      },
+      "size": {
+        "x": 7.733947,
+        "y": 2.539126,
+        "z": 6.604938,
+        "normalized": {
+          "x": 0.737784266,
+          "y": 0.24222137,
+          "z": 0.630081832,
+          "normalized": {
+            "x": 0.7377843,
+            "y": 0.242221385,
+            "z": 0.6300819,
+            "magnitude": 1.0,
+            "sqrMagnitude": 1.00000012
+          },
+          "magnitude": 0.99999994,
+          "sqrMagnitude": 0.99999994
+        },
+        "magnitude": 10.482667,
+        "sqrMagnitude": 109.8863
+      }
+    },
+    {
+      "name": "Palm_1_Rachis",
+      "center": {
+        "x": 2.45863628,
+        "y": 8.299363,
+        "z": -0.03620255,
+        "normalized": {
+          "x": 0.284039736,
+          "y": 0.9588034,
+          "z": -0.00418238435,
+          "magnitude": 1.0,
+          "sqrMagnitude": 1.0
+        },
+        "magnitude": 8.655959,
+        "sqrMagnitude": 74.92563
+      },
+      "size": {
+        "x": 7.74162769,
+        "y": 2.46890879,
+        "z": 6.611787,
+        "normalized": {
+          "x": 0.738995552,
+          "y": 0.235675573,
+          "z": 0.631143868,
+          "magnitude": 1.0,
+          "sqrMagnitude": 1.0
+        },
+        "magnitude": 10.4758787,
+        "sqrMagnitude": 109.744034
+      }
+    },
+    {
+      "name": "Palm_1_Trunk",
+      "center": {
+        "x": 1.053177,
+        "y": 4.007084,
+        "z": -0.176386192,
+        "normalized": {
+          "x": 0.253965557,
+          "y": 0.9662776,
+          "z": -0.04253418,
+          "magnitude": 1.0,
+          "sqrMagnitude": 1.0
+        },
+        "magnitude": 4.14692831,
+        "sqrMagnitude": 17.1970158
+      },
+      "size": {
+        "x": 2.73949456,
+        "y": 8.03550148,
+        "z": 0.986272454,
+        "normalized": {
+          "x": 0.320530742,
+          "y": 0.9401826,
+          "z": 0.115397431,
+          "normalized": {
+            "x": 0.320530772,
+            "y": 0.9401827,
+            "z": 0.115397438,
+            "magnitude": 1.0,
+            "sqrMagnitude": 1.0
+          },
+          "magnitude": 0.99999994,
+          "sqrMagnitude": 0.9999999
+        },
+        "magnitude": 8.546745,
+        "sqrMagnitude": 73.0468445
+      }
+    },
+    {
+      "name": "Palm_2_Fronds",
+      "center": {
+        "x": 0.74283886,
+        "y": 6.03177929,
+        "z": 1.31647754,
+        "normalized": {
+          "x": 0.119460076,
+          "y": 0.9700042,
+          "z": 0.211710125,
+          "magnitude": 1.0,
+          "sqrMagnitude": 1.0
+        },
+        "magnitude": 6.21830225,
+        "sqrMagnitude": 38.6672859
+      },
+      "size": {
+        "x": 7.38613129,
+        "y": 2.35101414,
+        "z": 6.44400454,
+        "normalized": {
+          "x": 0.7327475,
+          "y": 0.233234391,
+          "z": 0.639283,
+          "normalized": {
+            "x": 0.732747555,
+            "y": 0.2332344,
+            "z": 0.639283061,
+            "magnitude": 1.0,
+            "sqrMagnitude": 1.00000012
+          },
+          "magnitude": 0.99999994,
+          "sqrMagnitude": 0.99999994
+        },
+        "magnitude": 10.0800495,
+        "sqrMagnitude": 101.6074
+      }
+    },
+    {
+      "name": "Palm_2_Rachis",
+      "center": {
+        "x": 0.7429738,
+        "y": 5.9936614,
+        "z": 1.33071733,
+        "normalized": {
+          "x": 0.120136775,
+          "y": 0.9691582,
+          "z": 0.215173244,
+          "normalized": {
+            "x": 0.120136783,
+            "y": 0.969158232,
+            "z": 0.215173259,
+            "magnitude": 1.0,
+            "sqrMagnitude": 1.0
+          },
+          "magnitude": 0.99999994,
+          "sqrMagnitude": 0.99999994
+        },
+        "magnitude": 6.1843996,
+        "sqrMagnitude": 38.2467957
+      },
+      "size": {
+        "x": 7.3937254,
+        "y": 2.280303,
+        "z": 6.42202425,
+        "normalized": {
+          "x": 0.7353052,
+          "y": 0.226775885,
+          "z": 0.6386696,
+          "normalized": {
+            "x": 0.73530525,
+            "y": 0.2267759,
+            "z": 0.63866967,
+            "magnitude": 1.0,
+            "sqrMagnitude": 1.00000012
+          },
+          "magnitude": 0.99999994,
+          "sqrMagnitude": 0.9999999
+        },
+        "magnitude": 10.055315,
+        "sqrMagnitude": 101.109352
+      }
+    },
+    {
+      "name": "Palm_2_Trunk",
+      "center": {
+        "x": 0.276525974,
+        "y": 2.80084658,
+        "z": 0.326705456,
+        "normalized": {
+          "x": 0.0975963846,
+          "y": 0.9885238,
+          "z": 0.115306608,
+          "normalized": {
+            "x": 0.09759639,
+            "y": 0.988523841,
+            "z": 0.115306616,
+            "magnitude": 1.0,
+            "sqrMagnitude": 1.0
+          },
+          "magnitude": 0.99999994,
+          "sqrMagnitude": 0.99999994
+        },
+        "magnitude": 2.83336282,
+        "sqrMagnitude": 8.027945
+      },
+      "size": {
+        "x": 1.18469822,
+        "y": 5.65012169,
+        "z": 1.28691089,
+        "normalized": {
+          "x": 0.2002977,
+          "y": 0.955269754,
+          "z": 0.217578858,
+          "magnitude": 1.0,
+          "sqrMagnitude": 1.0
+        },
+        "magnitude": 5.914687,
+        "sqrMagnitude": 34.9835243
+      }
+    },
+    {
+      "name": "Palm_3_Fronds",
+      "center": {
+        "x": -0.596177459,
+        "y": 5.56414127,
+        "z": -0.068341136,
+        "normalized": {
+          "x": -0.106528617,
+          "y": 0.9942347,
+          "z": -0.0122116106,
+          "magnitude": 1.0,
+          "sqrMagnitude": 1.00000012
+        },
+        "magnitude": 5.59640646,
+        "sqrMagnitude": 31.319767
+      },
+      "size": {
+        "x": 7.08468151,
+        "y": 2.48629045,
+        "z": 6.45521641,
+        "normalized": {
+          "x": 0.71549964,
+          "y": 0.251096666,
+          "z": 0.6519284,
+          "magnitude": 1.0,
+          "sqrMagnitude": 0.99999994
+        },
+        "magnitude": 9.901726,
+        "sqrMagnitude": 98.0441742
+      }
+    },
+    {
+      "name": "Palm_3_Rachis",
+      "center": {
+        "x": -0.5962018,
+        "y": 5.52613258,
+        "z": -0.0683306456,
+        "normalized": {
+          "x": -0.107257143,
+          "y": 0.994155347,
+          "z": -0.0122927334,
+          "magnitude": 1.0,
+          "sqrMagnitude": 1.00000012
+        },
+        "magnitude": 5.558621,
+        "sqrMagnitude": 30.8982677
+      },
+      "size": {
+        "x": 7.09291458,
+        "y": 2.41537142,
+        "z": 6.462226,
+        "normalized": {
+          "x": 0.7168444,
+          "y": 0.244109169,
+          "z": 0.653103948,
+          "normalized": {
+            "x": 0.71684444,
+            "y": 0.244109184,
+            "z": 0.653104,
+            "magnitude": 1.0,
+            "sqrMagnitude": 1.00000012
+          },
+          "magnitude": 0.99999994,
+          "sqrMagnitude": 0.99999994
+        },
+        "magnitude": 9.894636,
+        "sqrMagnitude": 97.9038239
+      }
+    },
+    {
+      "name": "Palm_3_Trunk",
+      "center": {
+        "x": -0.166389182,
+        "y": 2.60993385,
+        "z": -0.103062943,
+        "normalized": {
+          "x": -0.06357375,
+          "y": 0.997199953,
+          "z": -0.0393781476,
+          "magnitude": 1.0,
+          "sqrMagnitude": 1.0
+        },
+        "magnitude": 2.61726236,
+        "sqrMagnitude": 6.850062
+      },
+      "size": {
+        "x": 0.9657984,
+        "y": 5.244526,
+        "z": 0.839625955,
+        "normalized": {
+          "x": 0.17890434,
+          "y": 0.9714952,
+          "z": 0.155532181,
+          "magnitude": 1.0,
+          "sqrMagnitude": 0.99999994
+        },
+        "magnitude": 5.39840651,
+        "sqrMagnitude": 29.14279
+      }
+    },
+    {
+      "name": "Scallop_Shell",
+      "center": {
+        "x": 0.0,
+        "y": 0.0500235967,
+        "z": 0.17400001,
+        "normalized": {
+          "x": 0.0,
+          "y": 0.276300251,
+          "z": 0.9610714,
+          "magnitude": 1.0,
+          "sqrMagnitude": 1.0
+        },
+        "magnitude": 0.181047961,
+        "sqrMagnitude": 0.0327783637
+      },
+      "size": {
+        "x": 0.585353553,
+        "y": 0.100047193,
+        "z": 0.34800002,
+        "normalized": {
+          "x": 0.850437939,
+          "y": 0.145354763,
+          "z": 0.505596,
+          "magnitude": 1.0,
+          "sqrMagnitude": 1.0
+        },
+        "magnitude": 0.6882966,
+        "sqrMagnitude": 0.47375223
+      }
+    },
+    {
+      "name": "Tropical_Rosette",
+      "center": {
+        "x": 0.08813149,
+        "y": 0.6076813,
+        "z": -0.168504983,
+        "normalized": {
+          "x": 0.138410509,
+          "y": 0.9543635,
+          "z": -0.264637083,
+          "magnitude": 1.0,
+          "sqrMagnitude": 1.0
+        },
+        "magnitude": 0.63673985,
+        "sqrMagnitude": 0.405437618
+      },
+      "size": {
+        "x": 2.0321703,
+        "y": 1.21536255,
+        "z": 1.8498776,
+        "normalized": {
+          "x": 0.676306248,
+          "y": 0.404472649,
+          "z": 0.615639269,
+          "magnitude": 1.0,
+          "sqrMagnitude": 1.0
+        },
+        "magnitude": 3.00480771,
+        "sqrMagnitude": 9.02887
+      }
+    },
+    {
+      "name": "Quality_Seabed",
+      "center": {
+        "x": 0.0,
+        "y": -5.5,
+        "z": 0.0,
+        "normalized": {
+          "x": 0.0,
+          "y": -1.0,
+          "z": 0.0,
+          "magnitude": 1.0,
+          "sqrMagnitude": 1.0
+        },
+        "magnitude": 5.5,
+        "sqrMagnitude": 30.25
+      },
+      "size": {
+        "x": 128.0,
+        "y": 17.0,
+        "z": 128.0,
+        "normalized": {
+          "x": 0.704009056,
+          "y": 0.0935012,
+          "z": 0.704009056,
+          "magnitude": 1.0,
+          "sqrMagnitude": 1.0
+        },
+        "magnitude": 181.815842,
+        "sqrMagnitude": 33057.0
+      }
+    },
+    {
+      "name": "Quality_Stone",
+      "center": {
+        "x": -0.0511230528,
+        "y": -0.0123886466,
+        "z": -0.00569725037,
+        "normalized": {
+          "x": -0.966220558,
+          "y": -0.234144166,
+          "z": -0.10767746,
+          "magnitude": 1.0,
+          "sqrMagnitude": 1.00000012
+        },
+        "magnitude": 0.0529103354,
+        "sqrMagnitude": 0.00279950374
+      },
+      "size": {
+        "x": 2.042305,
+        "y": 2.04531336,
+        "z": 2.0113945,
+        "normalized": {
+          "x": 0.579975069,
+          "y": 0.5808294,
+          "z": 0.5711971,
+          "magnitude": 1.0,
+          "sqrMagnitude": 0.99999994
+        },
+        "magnitude": 3.52136683,
+        "sqrMagnitude": 12.4000244
+      }
+    },
+    {
+      "name": "Water_Adaptive_320m",
+      "center": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "magnitude": 0.0,
+        "sqrMagnitude": 0.0
+      },
+      "size": {
+        "x": 320.0,
+        "y": 1.0,
+        "z": 320.0,
+        "normalized": {
+          "x": 0.707105041,
+          "y": 0.00220970344,
+          "z": 0.707105041,
+          "magnitude": 1.0,
+          "sqrMagnitude": 0.99999994
+        },
+        "magnitude": 452.549438,
+        "sqrMagnitude": 204801.0
+      }
+    },
+    {
+      "name": "Water_Grid_32m",
+      "center": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "magnitude": 0.0,
+        "sqrMagnitude": 0.0
+      },
+      "size": {
+        "x": 32.0,
+        "y": 1.0,
+        "z": 32.0,
+        "normalized": {
+          "x": 0.7069342,
+          "y": 0.0220916942,
+          "z": 0.7069342,
+          "magnitude": 1.0,
+          "sqrMagnitude": 1.0
+        },
+        "magnitude": 45.26588,
+        "sqrMagnitude": 2049.0
+      }
+    }
+  ]
+}

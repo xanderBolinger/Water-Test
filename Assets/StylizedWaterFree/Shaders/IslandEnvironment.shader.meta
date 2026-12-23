@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 76d24be5eab3fad4cad2b852b7805029
+ShaderImporter:
+  externalObjects: {}
+  defaultTextures: []
+  nonModifiableTextures: []
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 433534
+  packageName: "Stylized Tropical Water \u2013 Free (URP)"
+  packageVersion: 1.0.0
+  assetPath: Assets/StylizedWaterFree/Shaders/IslandEnvironment.shader
+  uploadId: 1058066

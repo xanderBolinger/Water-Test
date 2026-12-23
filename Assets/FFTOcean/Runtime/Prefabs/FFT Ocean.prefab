@@ -1,0 +1,87 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &3381468696812070219
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1513101861008618388}
+  - component: {fileID: 8345395573539537474}
+  m_Layer: 0
+  m_Name: FFT Ocean
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1513101861008618388
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3381468696812070219}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &8345395573539537474
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3381468696812070219}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 853d337d2c09d1447bf0b6e85e2bec5e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  spectrumShader: {fileID: 7200000, guid: e2397e6614e43ad42a5e0679b74f9c98, type: 3}
+  fftShader: {fileID: 7200000, guid: 30f56c4472160c941b586a10638291de, type: 3}
+  foamShader: {fileID: 7200000, guid: a2a12f9afdd1e254688503009c949d34, type: 3}
+  surfaceShader: {fileID: 4800000, guid: c9e3d557d8b1b864c9c90ae429519563, type: 3}
+  surfaceMaterial: {fileID: 2100000, guid: 14f5276cf5fdc74408bc55bc2fd2cd7e, type: 2}
+  size: 256
+  meshResolution: 512
+  worldSize: 400
+  windSpeed: 20
+  windAngleDegrees: 0
+  amplitude: 20
+  patchLength: 400
+  gravity: 9.81
+  waveSpeed: 1
+  detailWaves: 1
+  detailTiling: 7
+  detailStrength: 1
+  microWaves: 1
+  microTiling: 6
+  microStrength: 1
+  displacementScale: 20
+  choppiness: 0.8
+  foamThreshold: 0.6
+  foamGrowRate: 1.6
+  foamDecayRate: 3.5
+  foamCutoff: 0.3
+  foamNoiseScale: 0.36
+  foamSoftness: 0.18
+  foamResidue: 0.45
+  foamColor: {r: 1, g: 1, b: 1, a: 1}
+  contactFoamWidth: 3
+  contactFoamStrength: 1
+  wakeFadeRate: 0.5
+  maxFoamEmitters: 32
+  tileRings: 4
+  minTileResolution: 16
+  tileSkirtDepth: 4
+  horizonDistance: 20000
+  boundsPadding: 60
+  followCamera: 1
+  targetCamera: {fileID: 0}

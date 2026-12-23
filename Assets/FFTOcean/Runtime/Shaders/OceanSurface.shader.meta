@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: c9e3d557d8b1b864c9c90ae429519563
+ShaderImporter:
+  externalObjects: {}
+  defaultTextures: []
+  nonModifiableTextures: []
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 435182
+  packageName: FFT Ocean for URP
+  packageVersion: 1.0
+  assetPath: Assets/FFTOcean/Runtime/Shaders/OceanSurface.shader
+  uploadId: 1061316

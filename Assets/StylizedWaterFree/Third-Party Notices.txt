@@ -1,0 +1,14 @@
+Stylized Water — Free Edition v1.0
+Third-party notices and dependency provenance
+
+No third-party paid assets, fonts, audio, downloaded art libraries, copied proprietary shaders, SDK binaries or external service clients are intentionally included in this package. Source code, procedural geometry/textures and the generated sky were created for this project with AI assistance; see Documentation/AI_Assistance_Disclosure.md.
+
+Required Unity dependencies (resolved separately by the destination project):
+- Unity Universal Render Pipeline 14.0.12 and its normal Core, Shader Graph and other transitive Unity dependencies.
+- The water/receiver shaders reference Unity's installed URP ShaderLibrary includes. Unity package source code is not bundled as this product's own content.
+- The installed URP package LICENSE.md identifies the Unity Companion License for Unity-dependent projects: https://unity.com/legal/licenses/unity-companion-license
+- Consult LICENSE.md and Third Party Notices files in the installed Unity dependency packages for their notices. Those licenses govern the separately installed Unity packages; this notice does not replace them.
+
+Unity Asset Store Tools and Unity MCP were development/validation tools only. Neither is shipped or required by customers. The validation harness, local dependency caches, standalone test executable, logs, source snapshots and internal screenshots are excluded from proposed package content.
+
+AI tools do not operate at customer runtime and no customer/project data is sent to an external service by this asset. The publisher must confirm source ownership and the final AI disclosure before submission. Distribution is intended under the applicable Unity Asset Store EULA, subject to publisher/Unity approval; no additional restrictive end-user license is introduced here.

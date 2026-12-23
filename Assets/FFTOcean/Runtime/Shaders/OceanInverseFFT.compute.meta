@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 30f56c4472160c941b586a10638291de
+ComputeShaderImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 435182
+  packageName: FFT Ocean for URP
+  packageVersion: 1.0
+  assetPath: Assets/FFTOcean/Runtime/Shaders/OceanInverseFFT.compute
+  uploadId: 1061316

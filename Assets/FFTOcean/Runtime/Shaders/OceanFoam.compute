@@ -1,0 +1,145 @@
+#pragma kernel CSDerivatives
+#pragma kernel CSAccumulateFoam
+#pragma kernel CSInjectFoam
+#pragma kernel CSClearFoam
+
+struct FoamEmitter
+{
+    float3 position;
+    float radius;
+    float strength;
+};
+
+int _Size;
+
+float _TexelWorldSize;
+float _Lambda;
+float _HeightScale;
+Texture2D<float> _HeightTex;
+Texture2D<float> _DxTex;
+Texture2D<float> _DzTex;
+RWTexture2D<float> _JacobianTexture;
+RWTexture2D<float2> _SlopeTexture;
+
+Texture2D<float> _JacobianTexture_Read;
+RWTexture2D<float> _FoamTexture;
+float _FoamThreshold;
+float _FoamGrowRate;
+float _FoamDecayRate;
+float _DeltaTime;
+
+RWTexture2D<float> _InteractionTexture;
+StructuredBuffer<FoamEmitter> _FoamEmitters;
+int _FoamEmitterCount;
+float3 _OceanOrigin;
+float _OceanWorldSize;
+
+uint WrapIndex(int i, int size)
+{
+    return (uint)((i + size) % size);
+}
+
+[numthreads(8, 8, 1)]
+void CSDerivatives(uint3 id : SV_DispatchThreadID)
+{
+    if (id.x >= (uint)_Size || id.y >= (uint)_Size)
+    {
+        return;
+    }
+
+    uint left = WrapIndex((int)id.x - 1, _Size);
+    uint right = WrapIndex((int)id.x + 1, _Size);
+    uint down = WrapIndex((int)id.y - 1, _Size);
+    uint up = WrapIndex((int)id.y + 1, _Size);
+
+    float inverseStep = 1.0 / (2.0 * _TexelWorldSize);
+
+    float dDxdx = (_DxTex[uint2(right, id.y)] - _DxTex[uint2(left, id.y)]) * inverseStep;
+    float dDxdz = (_DxTex[uint2(id.x, up)] - _DxTex[uint2(id.x, down)]) * inverseStep;
+    float dDzdx = (_DzTex[uint2(right, id.y)] - _DzTex[uint2(left, id.y)]) * inverseStep;
+    float dDzdz = (_DzTex[uint2(id.x, up)] - _DzTex[uint2(id.x, down)]) * inverseStep;
+
+    float jxx = 1.0 + _Lambda * dDxdx;
+    float jzz = 1.0 + _Lambda * dDzdz;
+    float jxz = _Lambda * dDxdz;
+    float jzx = _Lambda * dDzdx;
+
+    _JacobianTexture[id.xy] = jxx * jzz - jxz * jzx;
+
+    float dHdx = (_HeightTex[uint2(right, id.y)] - _HeightTex[uint2(left, id.y)]) * inverseStep * _HeightScale;
+    float dHdz = (_HeightTex[uint2(id.x, up)] - _HeightTex[uint2(id.x, down)]) * inverseStep * _HeightScale;
+
+    _SlopeTexture[id.xy] = float2(dHdx / max(jxx, 0.1), dHdz / max(jzz, 0.1));
+}
+
+[numthreads(8, 8, 1)]
+void CSAccumulateFoam(uint3 id : SV_DispatchThreadID)
+{
+    if (id.x >= (uint)_Size || id.y >= (uint)_Size)
+    {
+        return;
+    }
+
+    float fold = 0.0;
+    float weightSum = 0.0;
+
+    [unroll]
+    for (int offsetY = -1; offsetY <= 1; offsetY++)
+    {
+        [unroll]
+        for (int offsetX = -1; offsetX <= 1; offsetX++)
+        {
+            uint2 sampleCoord = uint2(
+                WrapIndex((int)id.x + offsetX, _Size),
+                WrapIndex((int)id.y + offsetY, _Size));
+            float weight = (offsetX == 0 && offsetY == 0) ? 2.0 : 1.0;
+            fold += max(0.0, _FoamThreshold - _JacobianTexture_Read[sampleCoord]) * weight;
+            weightSum += weight;
+        }
+    }
+
+    fold /= weightSum;
+
+    float injected = saturate(fold * _FoamGrowRate);
+    float previous = _FoamTexture[id.xy];
+    float decayed = previous * saturate(1.0 - _FoamDecayRate * _DeltaTime) - 0.02 * _FoamDecayRate * _DeltaTime;
+
+    _FoamTexture[id.xy] = saturate(max(decayed, injected));
+}
+
+[numthreads(8, 8, 1)]
+void CSInjectFoam(uint3 id : SV_DispatchThreadID)
+{
+    if (id.x >= (uint)_Size || id.y >= (uint)_Size)
+    {
+        return;
+    }
+
+    float2 uv = (float2(id.xy) + 0.5) / (float)_Size;
+    float2 worldXZ = _OceanOrigin.xz + (uv - 0.5) * _OceanWorldSize;
+
+    float added = 0.0;
+    for (int i = 0; i < _FoamEmitterCount; i++)
+    {
+        FoamEmitter emitter = _FoamEmitters[i];
+        float distanceRatio = distance(worldXZ, emitter.position.xz) / max(emitter.radius, 0.001);
+        float shape = smoothstep(1.0, 0.55, distanceRatio);
+        added = max(added, shape * emitter.strength);
+    }
+
+    float previous = _InteractionTexture[id.xy];
+    float decayed = previous * saturate(1.0 - _FoamDecayRate * _DeltaTime) - 0.02 * _FoamDecayRate * _DeltaTime;
+    _InteractionTexture[id.xy] = saturate(max(decayed, added));
+}
+
+[numthreads(8, 8, 1)]
+void CSClearFoam(uint3 id : SV_DispatchThreadID)
+{
+    if (id.x >= (uint)_Size || id.y >= (uint)_Size)
+    {
+        return;
+    }
+
+    _FoamTexture[id.xy] = 0.0;
+    _InteractionTexture[id.xy] = 0.0;
+}

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: a2a12f9afdd1e254688503009c949d34
+ComputeShaderImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 435182
+  packageName: FFT Ocean for URP
+  packageVersion: 1.0
+  assetPath: Assets/FFTOcean/Runtime/Shaders/OceanFoam.compute
+  uploadId: 1061316
